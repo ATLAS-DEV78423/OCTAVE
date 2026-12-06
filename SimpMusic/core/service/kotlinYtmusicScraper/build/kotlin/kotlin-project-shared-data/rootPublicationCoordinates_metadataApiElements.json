@@ -1,0 +1,8 @@
+{
+  "buildPath": ":",
+  "projectPath": ":kotlinYtmusicScraper",
+  "moduleId": {
+    "groupId": "SimpMusic",
+    "moduleId": "kotlinYtmusicScraper"
+  }
+}

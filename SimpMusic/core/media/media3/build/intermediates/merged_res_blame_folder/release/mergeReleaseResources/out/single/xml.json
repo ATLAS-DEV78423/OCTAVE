@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.maxrave.media3-release-63:/xml/automotive_app_desc.xml",
+        "source": "com.maxrave.media3-main-64:/xml/automotive_app_desc.xml"
+    }
+]

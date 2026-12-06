@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="DetailItemsTest[jvm]" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-06T11:45:05.863Z" hostname="omarchy" time="0.006">
+  <properties/>
+  <testcase name="theHeaderSubtitleFallsBackToTheOwner[jvm]" classname="com.maxrave.simpmusic.ui.detail.DetailItemsTest" time="0.001"/>
+  <testcase name="aPlaylistShowsItsOwnerInsteadOfAYear[jvm]" classname="com.maxrave.simpmusic.ui.detail.DetailItemsTest" time="0.004"/>
+  <testcase name="anAlbumChipsAreTypeYearCountAndLength[jvm]" classname="com.maxrave.simpmusic.ui.detail.DetailItemsTest" time="0.0"/>
+  <testcase name="unknownDurationsLeaveOutTheLengthAndEmptyTrackListsAreNotCounted[jvm]" classname="com.maxrave.simpmusic.ui.detail.DetailItemsTest" time="0.001"/>
+  <testcase name="explicitTracksAddAnExplicitChip[jvm]" classname="com.maxrave.simpmusic.ui.detail.DetailItemsTest" time="0.0"/>
+  <testcase name="kindLabelsReadNaturally[jvm]" classname="com.maxrave.simpmusic.ui.detail.DetailItemsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

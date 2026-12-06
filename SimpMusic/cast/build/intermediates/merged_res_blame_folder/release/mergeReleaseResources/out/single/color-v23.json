@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "org.simpmusic.cast-release-51:/color-v23/abc_btn_colored_text_material.xml",
+        "source": "org.simpmusic.cast-appcompat-1.8.0-7:/color-v23/abc_btn_colored_text_material.xml"
+    },
+    {
+        "merged": "org.simpmusic.cast-release-51:/color-v23/abc_tint_edittext.xml",
+        "source": "org.simpmusic.cast-appcompat-1.8.0-7:/color-v23/abc_tint_edittext.xml"
+    },
+    {
+        "merged": "org.simpmusic.cast-release-51:/color-v23/abc_tint_btn_checkable.xml",
+        "source": "org.simpmusic.cast-appcompat-1.8.0-7:/color-v23/abc_tint_btn_checkable.xml"
+    },
+    {
+        "merged": "org.simpmusic.cast-release-51:/color-v23/abc_tint_spinner.xml",
+        "source": "org.simpmusic.cast-appcompat-1.8.0-7:/color-v23/abc_tint_spinner.xml"
+    },
+    {
+        "merged": "org.simpmusic.cast-release-51:/color-v23/abc_tint_seek_thumb.xml",
+        "source": "org.simpmusic.cast-appcompat-1.8.0-7:/color-v23/abc_tint_seek_thumb.xml"
+    },
+    {
+        "merged": "org.simpmusic.cast-release-51:/color-v23/abc_tint_default.xml",
+        "source": "org.simpmusic.cast-appcompat-1.8.0-7:/color-v23/abc_tint_default.xml"
+    },
+    {
+        "merged": "org.simpmusic.cast-release-51:/color-v23/abc_tint_switch_track.xml",
+        "source": "org.simpmusic.cast-appcompat-1.8.0-7:/color-v23/abc_tint_switch_track.xml"
+    },
+    {
+        "merged": "org.simpmusic.cast-release-51:/color-v23/abc_btn_colored_borderless_text_material.xml",
+        "source": "org.simpmusic.cast-appcompat-1.8.0-7:/color-v23/abc_btn_colored_borderless_text_material.xml"
+    },
+    {
+        "merged": "org.simpmusic.cast-release-51:/color-v23/abc_color_highlight_material.xml",
+        "source": "org.simpmusic.cast-appcompat-1.8.0-7:/color-v23/abc_color_highlight_material.xml"
+    }
+]

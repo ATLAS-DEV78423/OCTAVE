@@ -1,0 +1,10 @@
+com.maxrave.media3-pngs-0 /home/stanley/Projects/OCTAVE/SimpMusic/core/media/media3/build/generated/res/pngs/release
+com.maxrave.media3-resValues-1 /home/stanley/Projects/OCTAVE/SimpMusic/core/media/media3/build/generated/res/resValues/release
+com.maxrave.media3-updated_navigation_xml-2 /home/stanley/Projects/OCTAVE/SimpMusic/core/media/media3/build/generated/updated_navigation_xml/release
+com.maxrave.media3-mergeReleaseResources-3 /home/stanley/Projects/OCTAVE/SimpMusic/core/media/media3/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.maxrave.media3-mergeReleaseResources-4 /home/stanley/Projects/OCTAVE/SimpMusic/core/media/media3/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.maxrave.media3-release-5 /home/stanley/Projects/OCTAVE/SimpMusic/core/media/media3/build/intermediates/merged_res/release/mergeReleaseResources
+com.maxrave.media3-release-6 /home/stanley/Projects/OCTAVE/SimpMusic/core/media/media3/build/intermediates/packaged_res/release/packageReleaseResources
+com.maxrave.media3-main-7 /home/stanley/Projects/OCTAVE/SimpMusic/core/media/media3/src/main/res
+com.maxrave.media3-release-8 /home/stanley/Projects/OCTAVE/SimpMusic/core/media/media3/src/release/res
+gradleHome-0 /home/stanley/.gradle

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="SearchStateTest[jvm]" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-06T11:45:05.997Z" hostname="omarchy" time="0.001">
+  <properties/>
+  <testcase name="startsIdle[jvm]" classname="com.maxrave.simpmusic.ui.octave.SearchStateTest" time="0.0"/>
+  <testcase name="switchingFilterKeepsTheQueryAndResults[jvm]" classname="com.maxrave.simpmusic.ui.octave.SearchStateTest" time="0.0"/>
+  <testcase name="submitStoresTheQueryOnceAndShowsResults[jvm]" classname="com.maxrave.simpmusic.ui.octave.SearchStateTest" time="0.0"/>
+  <testcase name="recentsAreDedupedAndMostRecentFirst[jvm]" classname="com.maxrave.simpmusic.ui.octave.SearchStateTest" time="0.0"/>
+  <testcase name="forgettingARecentRemovesOnlyThatOne[jvm]" classname="com.maxrave.simpmusic.ui.octave.SearchStateTest" time="0.0"/>
+  <testcase name="blankSubmitChangesNothing[jvm]" classname="com.maxrave.simpmusic.ui.octave.SearchStateTest" time="0.0"/>
+  <testcase name="recentsAreCappedAtTen[jvm]" classname="com.maxrave.simpmusic.ui.octave.SearchStateTest" time="0.0"/>
+  <testcase name="typingDoesNotSubmit[jvm]" classname="com.maxrave.simpmusic.ui.octave.SearchStateTest" time="0.0"/>
+  <testcase name="clearingGoesBackToIdleButKeepsRecents[jvm]" classname="com.maxrave.simpmusic.ui.octave.SearchStateTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

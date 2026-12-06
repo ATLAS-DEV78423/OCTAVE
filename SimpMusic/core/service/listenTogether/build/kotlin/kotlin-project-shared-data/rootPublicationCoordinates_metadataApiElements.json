@@ -1,0 +1,8 @@
+{
+  "buildPath": ":",
+  "projectPath": ":listenTogether",
+  "moduleId": {
+    "groupId": "SimpMusic",
+    "moduleId": "listenTogether"
+  }
+}

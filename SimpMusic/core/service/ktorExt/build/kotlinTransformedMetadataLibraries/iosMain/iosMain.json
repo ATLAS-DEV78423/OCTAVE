@@ -1,0 +1,17 @@
+[
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-darwin"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-darwin"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/build/kotlinTransformedMetadataLibraries/iosMain/io.ktor-ktor-client-darwin-3.6.2-darwinMain-5Bbt-g.klib",
+    "sourceSetName": "darwinMain"
+  }
+]

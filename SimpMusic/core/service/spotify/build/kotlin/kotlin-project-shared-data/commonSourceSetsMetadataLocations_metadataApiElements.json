@@ -1,0 +1,8 @@
+{
+  "locationBySourceSetName": {
+    "appleMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/classes/kotlin/metadata/appleMain/klib/spotify_appleMain",
+    "commonMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/classes/kotlin/metadata/commonMain",
+    "iosMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/classes/kotlin/metadata/iosMain/klib/spotify_iosMain",
+    "nativeMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/classes/kotlin/metadata/nativeMain/klib/spotify_nativeMain"
+  }
+}

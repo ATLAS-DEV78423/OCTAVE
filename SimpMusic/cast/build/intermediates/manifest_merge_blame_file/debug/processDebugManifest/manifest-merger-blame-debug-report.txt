@@ -1,0 +1,19 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="org.simpmusic.cast" >
+4
+5    <uses-sdk android:minSdkVersion="26" />
+5-->INJECTED
+5-->INJECTED
+6
+7    <application>
+7-->/home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:4:5-8:19
+8        <meta-data
+8-->/home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:5:9-7:70
+9            android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
+9-->/home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:6:13-93
+10            android:value="org.simpmusic.cast.CastOptionsProvider" />
+10-->/home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:7:13-67
+11    </application>
+12
+13</manifest>

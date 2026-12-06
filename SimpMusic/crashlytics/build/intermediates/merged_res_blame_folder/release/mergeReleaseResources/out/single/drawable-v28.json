@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "org.simpmusic.crashlytics-release-42:/drawable-v28/m3_focus_ring_framework_button_background.xml",
+        "source": "org.simpmusic.crashlytics-material-1.14.0-20:/drawable-v28/m3_focus_ring_framework_button_background.xml"
+    },
+    {
+        "merged": "org.simpmusic.crashlytics-release-42:/drawable-v28/m3_focus_ring_framework_button_background_shape.xml",
+        "source": "org.simpmusic.crashlytics-material-1.14.0-20:/drawable-v28/m3_focus_ring_framework_button_background_shape.xml"
+    }
+]

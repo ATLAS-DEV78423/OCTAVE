@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="LibraryMappingTest[jvm]" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-06T11:45:05.945Z" hostname="omarchy" time="0.01">
+  <properties/>
+  <testcase name="albums are kept out of the playlist filter even when saved as a collection[jvm]" classname="com.maxrave.simpmusic.ui.library.LibraryMappingTest" time="0.008"/>
+  <testcase name="playlists from every source are de-duplicated by id[jvm]" classname="com.maxrave.simpmusic.ui.library.LibraryMappingTest" time="0.002"/>
+  <testcase name="artists and songs only come from the recently added feed[jvm]" classname="com.maxrave.simpmusic.ui.library.LibraryMappingTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

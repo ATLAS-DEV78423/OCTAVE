@@ -1,0 +1,137 @@
+[
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-datetime-0.8.0-commonMain-gspK2g.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "com.eygraber",
+        "name": "uri-kmp"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "com.eygraber",
+        "name": "uri-kmp"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/kotlinTransformedMetadataLibraries/commonMain/com.eygraber-uri-kmp-0.0.21-commonMain-c_wI1Q.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlin",
+        "name": "kotlin-stdlib"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlin",
+        "name": "kotlin-stdlib"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlin-kotlin-stdlib-2.4.21-commonMain-MgaIfA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/kotlinTransformedMetadataLibraries/commonMain/co.touchlab-kermit-2.2.0-commonMain-SMX0Kg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/kotlinTransformedMetadataLibraries/commonMain/co.touchlab-kermit-io-2.2.0-commonMain-lcaaYQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-serialization-core-1.9.0-commonMain-DVGtaQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/kotlinTransformedMetadataLibraries/commonMain/co.touchlab-kermit-core-2.2.0-commonMain-pjv-gA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-io-core-0.8.0-commonMain-xiPa1w.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-io-bytestring-0.8.0-commonMain-VZ6v5A.klib",
+    "sourceSetName": "commonMain"
+  }
+]

@@ -1,0 +1,34 @@
+{
+    "logs": [
+        {
+            "outputFile": "org.simpmusic.cast.cast-empty-mergeReleaseResources-40:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "/home/stanley/.gradle/caches/9.8.1/transforms/2c1698fcee657fdc3d6fdead50c6cdf8/transformed/appcompat-1.8.0/res/values-h720dp-v13/values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "org.simpmusic.cast.cast-empty-release-42:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "/home/stanley/.gradle/caches/9.8.1/transforms/2c1698fcee657fdc3d6fdead50c6cdf8/transformed/appcompat-1.8.0/res/values-h720dp-v13/values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        }
+    ]
+}

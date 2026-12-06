@@ -1,0 +1,8 @@
+{
+  "buildPath": ":",
+  "projectPath": ":aiService",
+  "moduleId": {
+    "groupId": "SimpMusic",
+    "moduleId": "aiService"
+  }
+}

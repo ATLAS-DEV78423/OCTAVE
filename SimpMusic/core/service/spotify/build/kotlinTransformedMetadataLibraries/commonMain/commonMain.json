@@ -1,0 +1,632 @@
+[
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlin",
+        "name": "kotlin-stdlib"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlin",
+        "name": "kotlin-stdlib"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlin-kotlin-stdlib-2.4.21-commonMain-MgaIfA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "ktorExt"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":ktorExt",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/build/classes/kotlin/metadata/commonMain",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-encoding"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-encoding"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-client-encoding-3.6.2-commonMain-esRxgQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-serialization-kotlinx-json"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-serialization-kotlinx-json"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-serialization-kotlinx-json-3.6.2-commonMain-TyAjGQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-content-negotiation"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-content-negotiation"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-client-content-negotiation-3.6.2-commonMain-euNnlQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-serialization-kotlinx-protobuf"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-serialization-kotlinx-protobuf"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-serialization-kotlinx-protobuf-3.6.2-commonMain-YlXgDQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-logging"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-logging"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-client-logging-3.6.2-commonMain-NJszRw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlin",
+        "name": "kotlin-reflect"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlin",
+        "name": "kotlin-reflect"
+      }
+    },
+    "file": "/home/stanley/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-reflect/2.4.21/123e9b5b31f85b43025149fb1a34bb569288157/kotlin-reflect-2.4.21.jar",
+    "sourceSetName": null
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlin",
+        "name": "kotlin-test"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlin",
+        "name": "kotlin-test"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlin-kotlin-test-2.4.21-annotationsCommonMain-7zDpFw.klib",
+    "sourceSetName": "annotationsCommonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlin",
+        "name": "kotlin-test"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlin",
+        "name": "kotlin-test"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlin-kotlin-test-2.4.21-assertionsCommonMain-7zDpFw.klib",
+    "sourceSetName": "assertionsCommonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "commons-codec",
+        "name": "commons-codec"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "commons-codec",
+        "name": "commons-codec"
+      }
+    },
+    "file": "/home/stanley/.gradle/caches/modules-2/files-2.1/commons-codec/commons-codec/1.23.0/11adf2daaeb941e80599a3e8010d63aed995f509/commons-codec-1.23.0.jar",
+    "sourceSetName": null
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "common"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":common",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/commonMain",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.slf4j",
+        "name": "slf4j-android"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.slf4j",
+        "name": "slf4j-android"
+      }
+    },
+    "file": "/home/stanley/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-android/1.7.36/136797e409128939b88a89b8a8880550b7c12e8/slf4j-android-1.7.36.jar",
+    "sourceSetName": null
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-client-core-3.6.2-jvmAndPosixMain-7JGbgA.klib",
+    "sourceSetName": "jvmAndPosixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-client-core-3.6.2-commonMain-7JGbgA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-cio"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-cio"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-client-cio-3.6.2-commonMain-vHU_VA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-coroutines-core-1.11.0-concurrentMain-BviMwQ.klib",
+    "sourceSetName": "concurrentMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-coroutines-core-1.11.0-commonMain-BviMwQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-serialization-kotlinx"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-serialization-kotlinx"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-serialization-kotlinx-3.6.2-commonMain-IHB1Fg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-json"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-json"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-serialization-json-1.11.0-commonMain-1M5Mww.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-json-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-json-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-serialization-json-io-1.11.0-commonMain-LT4sUA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-serialization"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-serialization"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-serialization-3.6.2-commonMain-wM1nNg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-protobuf"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-protobuf"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-serialization-protobuf-1.11.0-commonMain-BEIoGQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-datetime-0.8.0-commonMain-gspK2g.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "com.eygraber",
+        "name": "uri-kmp"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "com.eygraber",
+        "name": "uri-kmp"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/com.eygraber-uri-kmp-0.0.21-commonMain-c_wI1Q.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.slf4j",
+        "name": "slf4j-api"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.slf4j",
+        "name": "slf4j-api"
+      }
+    },
+    "file": "/home/stanley/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/1.7.36/6c62681a2f655b49963a5983b8b0950a6120ae14/slf4j-api-1.7.36.jar",
+    "sourceSetName": null
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-http"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-http"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-http-3.6.2-commonMain-SJ5Lsw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-http-cio"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-http-cio"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-http-cio-3.6.2-jvmAndPosixMain-dle_OQ.klib",
+    "sourceSetName": "jvmAndPosixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-http-cio"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-http-cio"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-http-cio-3.6.2-commonMain-dle_OQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-events"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-events"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-events-3.6.2-commonMain-uuFDaw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-websocket-serialization"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-websocket-serialization"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-websocket-serialization-3.6.2-commonMain-iH8_IQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-sse"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-sse"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-sse-3.6.2-commonMain-F-gmyQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-websockets"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-websockets"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-websockets-3.6.2-commonMain-sxoKrw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-network-tls"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-network-tls"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-network-tls-3.6.2-commonMain-bglXaA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-serialization-core-1.11.0-commonMain-POu6Pw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-openapi-schema"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-openapi-schema"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-openapi-schema-3.6.2-commonMain-FnYDtg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-io-core-0.9.3-commonMain-1Gk-YA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-utils"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-utils"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-utils-3.6.2-commonMain-spT_hw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-io-3.6.2-jvmAndPosixMain--8VUNg.klib",
+    "sourceSetName": "jvmAndPosixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-io-3.6.2-commonMain--8VUNg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-network"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-network"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/io.ktor-ktor-network-3.6.2-commonMain-tOz8aw.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/spotify/build/kotlinTransformedMetadataLibraries/commonMain/org.jetbrains.kotlinx-kotlinx-io-bytestring-0.9.3-commonMain-ZeQK4w.klib",
+    "sourceSetName": "commonMain"
+  }
+]

@@ -1,0 +1,2 @@
+com.maxrave.simpmusic.composeapp
+raw aboutlibraries

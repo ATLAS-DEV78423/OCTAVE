@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="HomeSectionsTest[jvm]" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-06T11:45:05.872Z" hostname="omarchy" time="0.006">
+  <properties/>
+  <testcase name="anEmptyFeedProducesNoSections[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.001"/>
+  <testcase name="theMoreEndpointSurvivesAsABrowseId[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.001"/>
+  <testcase name="aBlankSubtitleIsDropped[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.0"/>
+  <testcase name="anAlbumCardKeepsItsBrowseIdKindCoverAndArtist[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.001"/>
+  <testcase name="aShelfIsCappedAtTheCardLimit[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.001"/>
+  <testcase name="shelfTitleAndSubtitleAreKept[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.0"/>
+  <testcase name="aShelfWithNoUsableCardsIsDropped[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.001"/>
+  <testcase name="anArtistCardHasNoPlayableIdButKeepsItsBrowseId[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.0"/>
+  <testcase name="descriptionBecomesTheSubtitleWhenThereIsNoArtist[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.0"/>
+  <testcase name="aPlaylistCardUsesThePlaylistId[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.0"/>
+  <testcase name="duplicateCardsInsideAShelfAreKeptOnce[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.0"/>
+  <testcase name="cardsWithNoUsableIdAndNullContentsAreDropped[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.0"/>
+  <testcase name="aSongCardFallsBackToTheVideoId[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.0"/>
+  <testcase name="greetingFollowsTheTimeOfDay[jvm]" classname="com.maxrave.simpmusic.ui.home.HomeSectionsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

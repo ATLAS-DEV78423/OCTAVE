@@ -1,0 +1,662 @@
+[
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.paging",
+        "name": "paging-common"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.paging",
+        "name": "paging-common"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.paging-paging-common-3.5.3-nonJvmMain-YDGfdg.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.paging",
+        "name": "paging-common"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.paging",
+        "name": "paging-common"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.paging-paging-common-3.5.3-appleMain-MvtQoQ.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.paging",
+        "name": "paging-common"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.paging",
+        "name": "paging-common"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.paging-paging-common-3.5.3-unixMain-YDGfdg.klib",
+    "sourceSetName": "unixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.paging",
+        "name": "paging-common"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.paging",
+        "name": "paging-common"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.paging-paging-common-3.5.3-nativeMain-YDGfdg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.room",
+        "name": "room-runtime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.room",
+        "name": "room-runtime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.room-room-runtime-2.8.5-nativeMain-zrw9yA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.room",
+        "name": "room-runtime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.room",
+        "name": "room-runtime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.room-room-runtime-2.8.5-jvmNativeMain-zrw9yA.klib",
+    "sourceSetName": "jvmNativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-json"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-json"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-serialization-json-1.13.0-nativeMain-_SA-ew.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "common"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":common",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/iosMain/klib/common_iosMain",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "common"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":common",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/appleMain/klib/common_appleMain",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "common"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":common",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/nativeMain/klib/common_nativeMain",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.annotation",
+        "name": "annotation"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.annotation",
+        "name": "annotation"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.annotation-annotation-1.9.1-nonJvmMain-WmoUwA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-coroutines-core-1.11.0-nativeDarwinMain-_rPXvA.klib",
+    "sourceSetName": "nativeDarwinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-coroutines-core-1.11.0-nativeMain-BviMwQ.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.collection",
+        "name": "collection"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.collection",
+        "name": "collection"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.collection-collection-1.5.0-darwinMain-1oCDtg.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.collection",
+        "name": "collection"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.collection",
+        "name": "collection"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.collection-collection-1.5.0-unixMain-j7f1lg.klib",
+    "sourceSetName": "unixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.collection",
+        "name": "collection"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.collection",
+        "name": "collection"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.collection-collection-1.5.0-nativeMain-j7f1lg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.collection",
+        "name": "collection"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.collection",
+        "name": "collection"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.collection-collection-1.5.0-nonJvmMain-j7f1lg.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.room",
+        "name": "room-common"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.room",
+        "name": "room-common"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.room-room-common-2.8.5-nativeMain-FV9dPA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.sqlite",
+        "name": "sqlite"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.sqlite",
+        "name": "sqlite"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.sqlite-sqlite-2.6.2-nativeMain-Y3bhRQ.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "androidx.sqlite",
+        "name": "sqlite-framework"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "androidx.sqlite",
+        "name": "sqlite-framework"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/androidx.sqlite-sqlite-framework-2.6.2-nativeMain-5Ubkcg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-atomicfu-0.27.0-nativeUnixLikeMain-7K06eQ.klib",
+    "sourceSetName": "nativeUnixLikeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-atomicfu-0.27.0-appleMain-NDYgJg.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-atomicfu-0.27.0-nativeMain-7K06eQ.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-atomicfu-0.27.0-commonMain-7K06eQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-serialization-core-1.13.0-nativeMain-0AGgZg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.8.0-darwinMain-HeEIcg.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.8.0-tzdbOnFilesystemMain-gspK2g.klib",
+    "sourceSetName": "tzdbOnFilesystemMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.8.0-tzfileMain-gspK2g.klib",
+    "sourceSetName": "tzfileMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.8.0-commonKotlinMain-gspK2g.klib",
+    "sourceSetName": "commonKotlinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "com.eygraber",
+        "name": "uri-kmp"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "com.eygraber",
+        "name": "uri-kmp"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/com.eygraber-uri-kmp-0.0.21-appleMain-Ib9MjA.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-2.2.0-nativeMain-SMX0Kg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-2.2.0-commonMain-SMX0Kg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-io-2.2.0-nativeMain-lcaaYQ.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-io-2.2.0-commonMain-lcaaYQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-core-2.2.0-appleMain-JaUPHA.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-core-2.2.0-nativeMain-pjv-gA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-core-2.2.0-commonMain-pjv-gA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.8.0-appleMain-O_WPsw.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.8.0-nativeNonAndroidMain-xiPa1w.klib",
+    "sourceSetName": "nativeNonAndroidMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.8.0-nativeMain-xiPa1w.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.8.0-commonMain-xiPa1w.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-bytestring-0.8.0-appleMain-KeI2ow.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-bytestring-0.8.0-nativeMain-VZ6v5A.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-bytestring-0.8.0-commonMain-VZ6v5A.klib",
+    "sourceSetName": "commonMain"
+  }
+]

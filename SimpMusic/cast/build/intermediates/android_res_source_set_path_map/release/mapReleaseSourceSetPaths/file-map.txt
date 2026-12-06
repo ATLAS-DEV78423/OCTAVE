@@ -1,0 +1,10 @@
+org.simpmusic.cast-pngs-0 /home/stanley/Projects/OCTAVE/SimpMusic/cast/build/generated/res/pngs/release
+org.simpmusic.cast-resValues-1 /home/stanley/Projects/OCTAVE/SimpMusic/cast/build/generated/res/resValues/release
+org.simpmusic.cast-updated_navigation_xml-2 /home/stanley/Projects/OCTAVE/SimpMusic/cast/build/generated/updated_navigation_xml/release
+org.simpmusic.cast-mergeReleaseResources-3 /home/stanley/Projects/OCTAVE/SimpMusic/cast/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+org.simpmusic.cast-mergeReleaseResources-4 /home/stanley/Projects/OCTAVE/SimpMusic/cast/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+org.simpmusic.cast-release-5 /home/stanley/Projects/OCTAVE/SimpMusic/cast/build/intermediates/merged_res/release/mergeReleaseResources
+org.simpmusic.cast-release-6 /home/stanley/Projects/OCTAVE/SimpMusic/cast/build/intermediates/packaged_res/release/packageReleaseResources
+org.simpmusic.cast-main-7 /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/res
+org.simpmusic.cast-release-8 /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/release/res
+gradleHome-0 /home/stanley/.gradle

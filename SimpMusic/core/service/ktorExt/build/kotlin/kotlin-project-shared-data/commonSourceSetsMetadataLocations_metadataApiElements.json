@@ -1,0 +1,8 @@
+{
+  "locationBySourceSetName": {
+    "appleMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/build/classes/kotlin/metadata/appleMain/klib/ktorExt_appleMain",
+    "commonMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/build/classes/kotlin/metadata/commonMain",
+    "iosMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/build/classes/kotlin/metadata/iosMain/klib/ktorExt_iosMain",
+    "nativeMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/build/classes/kotlin/metadata/nativeMain/klib/ktorExt_nativeMain"
+  }
+}

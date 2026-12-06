@@ -1,0 +1,752 @@
+[
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "common"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":common",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/iosMain/klib/common_iosMain",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "common"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":common",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/appleMain/klib/common_appleMain",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "common"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":common",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/nativeMain/klib/common_nativeMain",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "ktorExt"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":ktorExt",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/build/classes/kotlin/metadata/iosMain/klib/ktorExt_iosMain",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "ktorExt"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":ktorExt",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/build/classes/kotlin/metadata/appleMain/klib/ktorExt_appleMain",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "SimpMusic",
+        "name": "ktorExt"
+      },
+      "componentId": {
+        "type": "project",
+        "projectPath": ":ktorExt",
+        "buildPath": ":"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/build/classes/kotlin/metadata/nativeMain/klib/ktorExt_nativeMain",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-encoding"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-encoding"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-client-encoding-3.6.2-darwinMain-5p3wlg.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.8.0-darwinMain-HeEIcg.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.8.0-tzdbOnFilesystemMain-gspK2g.klib",
+    "sourceSetName": "tzdbOnFilesystemMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.8.0-tzfileMain-gspK2g.klib",
+    "sourceSetName": "tzfileMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-datetime"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-datetime-0.8.0-commonKotlinMain-gspK2g.klib",
+    "sourceSetName": "commonKotlinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "com.eygraber",
+        "name": "uri-kmp"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "com.eygraber",
+        "name": "uri-kmp"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/com.eygraber-uri-kmp-0.0.21-appleMain-Ib9MjA.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-2.2.0-nativeMain-SMX0Kg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-2.2.0-commonMain-SMX0Kg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-io-2.2.0-nativeMain-lcaaYQ.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-io-2.2.0-commonMain-lcaaYQ.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-client-core-3.6.2-posixMain-7JGbgA.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-client-core-3.6.2-nonJvmMain-7JGbgA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-cio"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-cio"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-client-cio-3.6.2-posixMain-vHU_VA.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-cio"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-cio"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-client-cio-3.6.2-nonJvmMain-vHU_VA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-client-darwin"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-client-darwin"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-client-darwin-3.6.2-darwinMain-5Bbt-g.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-coroutines-core-1.11.0-nativeDarwinMain-_rPXvA.klib",
+    "sourceSetName": "nativeDarwinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-coroutines-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-coroutines-core-1.11.0-nativeMain-BviMwQ.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-serialization-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-serialization-core-1.11.0-nativeMain-POu6Pw.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-core-2.2.0-appleMain-JaUPHA.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-core-2.2.0-nativeMain-pjv-gA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "co.touchlab",
+        "name": "kermit-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/co.touchlab-kermit-core-2.2.0-commonMain-pjv-gA.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.9.3-appleMain-Kako3A.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.9.3-nativeNonMingwMain-1Gk-YA.klib",
+    "sourceSetName": "nativeNonMingwMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.9.3-nativeNonAndroidMain-1Gk-YA.klib",
+    "sourceSetName": "nativeNonAndroidMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-core"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-core-0.9.3-nativeMain-1Gk-YA.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-http"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-http"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-http-3.6.2-posixMain-SJ5Lsw.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-http-cio"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-http-cio"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-http-cio-3.6.2-nonJvmMain-dle_OQ.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-websockets"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-websockets"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-websockets-3.6.2-nonJvmMain-sxoKrw.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-network-tls"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-network-tls"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-network-tls-3.6.2-nonJvmMain-bglXaA.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-atomicfu-0.23.1-nativeMain-wFq7cg.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "atomicfu"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-atomicfu-0.23.1-commonMain-wFq7cg.klib",
+    "sourceSetName": "commonMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-bytestring-0.9.3-appleMain-6F6c7g.klib",
+    "sourceSetName": "appleMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "org.jetbrains.kotlinx",
+        "name": "kotlinx-io-bytestring"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/org.jetbrains.kotlinx-kotlinx-io-bytestring-0.9.3-nativeMain-ZeQK4w.klib",
+    "sourceSetName": "nativeMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-utils"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-utils"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-utils-3.6.2-darwinMain-dt_OmQ.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-utils"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-utils"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-utils-3.6.2-nixMain-spT_hw.klib",
+    "sourceSetName": "nixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-utils"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-utils"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-utils-3.6.2-posixMain-spT_hw.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-io-3.6.2-darwinMain-MUFWJg.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-io-3.6.2-posixMain--8VUNg.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-io"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-io"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-io-3.6.2-nonJvmMain--8VUNg.klib",
+    "sourceSetName": "nonJvmMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-network"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-network"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-network-3.6.2-iosMain-zb-kDg.klib",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-network"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-network"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-network-3.6.2-darwinMain-zb-kDg.klib",
+    "sourceSetName": "darwinMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-network"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-network"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-network-3.6.2-nixMain-tOz8aw.klib",
+    "sourceSetName": "nixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-network"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-network"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-network-3.6.2-posixMain-tOz8aw.klib",
+    "sourceSetName": "posixMain"
+  },
+  {
+    "moduleId": {
+      "groupAndName": {
+        "group": "io.ktor",
+        "name": "ktor-network"
+      },
+      "componentId": {
+        "type": "module",
+        "group": "io.ktor",
+        "name": "ktor-network"
+      }
+    },
+    "file": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/kotlinTransformedMetadataLibraries/nativeMain/io.ktor-ktor-network-3.6.2-nonJvmMain-tOz8aw.klib",
+    "sourceSetName": "nonJvmMain"
+  }
+]

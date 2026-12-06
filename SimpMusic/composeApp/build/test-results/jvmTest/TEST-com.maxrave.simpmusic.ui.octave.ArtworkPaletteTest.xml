@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ArtworkPaletteTest[jvm]" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-06T11:45:05.981Z" hostname="omarchy" time="0.012">
+  <properties/>
+  <testcase name="fallsBackWhenThereAreNoSwatches[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.001"/>
+  <testcase name="fallsBackWhenEverySwatchIsGrayscale[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.0"/>
+  <testcase name="readableTextTurnsBlackOnAWhiteBackground[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.006"/>
+  <testcase name="prefersChromaOverRawPopulation[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.0"/>
+  <testcase name="picksTheVividSwatchOverAWhiteSwatch[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.0"/>
+  <testcase name="distinctSeedsProduceDistinctGradients[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.0"/>
+  <testcase name="buildsAGradientFromTheSeed[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.0"/>
+  <testcase name="emptySwatchesProduceTheNeutralPalette[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.0"/>
+  <testcase name="contrastRatioMatchesTheStandardFormula[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.001"/>
+  <testcase name="picksTheVividSwatchOverABlackSwatch[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.0"/>
+  <testcase name="textAlwaysClearsFourAndAHalfToOne[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.003"/>
+  <testcase name="readableTextKeepsAnAlreadyGoodColour[jvm]" classname="com.maxrave.simpmusic.ui.octave.ArtworkPaletteTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

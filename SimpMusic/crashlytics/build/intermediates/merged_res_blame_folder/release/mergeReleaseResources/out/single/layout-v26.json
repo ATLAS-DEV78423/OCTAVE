@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "org.simpmusic.crashlytics-release-42:/layout-v26/mtrl_calendar_month.xml",
+        "source": "org.simpmusic.crashlytics-material-1.14.0-20:/layout-v26/mtrl_calendar_month.xml"
+    },
+    {
+        "merged": "org.simpmusic.crashlytics-release-42:/layout-v26/abc_screen_toolbar.xml",
+        "source": "org.simpmusic.crashlytics-appcompat-1.8.0-8:/layout-v26/abc_screen_toolbar.xml"
+    }
+]

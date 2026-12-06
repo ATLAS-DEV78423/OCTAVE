@@ -1,0 +1,8 @@
+{
+  "buildPath": ":",
+  "projectPath": ":lastfm",
+  "moduleId": {
+    "groupId": "SimpMusic",
+    "moduleId": "lastfm"
+  }
+}

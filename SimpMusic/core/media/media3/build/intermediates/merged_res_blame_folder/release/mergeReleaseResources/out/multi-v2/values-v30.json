@@ -1,0 +1,34 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.maxrave.media3-release-63:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/home/stanley/.gradle/caches/9.8.1/transforms/c84c8ebdb96f5513879e56b9f8583518/transformed/material3/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.maxrave.media3-mergeReleaseResources-61:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/home/stanley/.gradle/caches/9.8.1/transforms/c84c8ebdb96f5513879e56b9f8583518/transformed/material3/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

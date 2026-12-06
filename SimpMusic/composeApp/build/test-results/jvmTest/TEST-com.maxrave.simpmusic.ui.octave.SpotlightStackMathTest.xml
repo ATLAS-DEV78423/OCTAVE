@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="SpotlightStackMathTest[jvm]" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-06T11:45:05.999Z" hostname="omarchy" time="0.001">
+  <properties/>
+  <testcase name="aLongDragCommits[jvm]" classname="com.maxrave.simpmusic.ui.octave.SpotlightStackMathTest" time="0.0"/>
+  <testcase name="aFastFlingCommitsEvenWithLittleProgress[jvm]" classname="com.maxrave.simpmusic.ui.octave.SpotlightStackMathTest" time="0.0"/>
+  <testcase name="aShortDragBelowTheThresholdCancels[jvm]" classname="com.maxrave.simpmusic.ui.octave.SpotlightStackMathTest" time="0.0"/>
+  <testcase name="eachCardBehindShrinksFadesAndLifts[jvm]" classname="com.maxrave.simpmusic.ui.octave.SpotlightStackMathTest" time="0.001"/>
+  <testcase name="thirdLayerMatchesTheSpecNumbers[jvm]" classname="com.maxrave.simpmusic.ui.octave.SpotlightStackMathTest" time="0.0"/>
+  <testcase name="frontCardSitsFlatAndOpaque[jvm]" classname="com.maxrave.simpmusic.ui.octave.SpotlightStackMathTest" time="0.0"/>
+  <testcase name="dragProgressIsMeasuredAgainstNinetyPercentOfTheCard[jvm]" classname="com.maxrave.simpmusic.ui.octave.SpotlightStackMathTest" time="0.0"/>
+  <testcase name="onlyFourCardsAreComposed[jvm]" classname="com.maxrave.simpmusic.ui.octave.SpotlightStackMathTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

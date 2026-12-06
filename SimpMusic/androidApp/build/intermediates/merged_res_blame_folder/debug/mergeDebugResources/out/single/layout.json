@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.maxrave.simpmusic.androidApp-mergeDebugResources-108:/layout/widget_preview_insights.xml",
+        "source": "com.maxrave.simpmusic.androidApp-main-111:/layout/widget_preview_insights.xml"
+    },
+    {
+        "merged": "com.maxrave.simpmusic.androidApp-mergeDebugResources-108:/layout/widget_preview_playlists.xml",
+        "source": "com.maxrave.simpmusic.androidApp-main-111:/layout/widget_preview_playlists.xml"
+    },
+    {
+        "merged": "com.maxrave.simpmusic.androidApp-mergeDebugResources-108:/layout/widget_preview_turntable.xml",
+        "source": "com.maxrave.simpmusic.androidApp-main-111:/layout/widget_preview_turntable.xml"
+    }
+]
