@@ -125,3 +125,45 @@ confirmations, equalizer help, vote-lyrics and share sheets.
 `MixForYouDestination` and `AnalyticsDestination` are still registered, but their only entry points
 were the old bottom bars. On a phone the Octave chrome has no way to reach them; they are reachable
 on tablet/desktop through the rail until that shell is ported.
+
+## Debug pass — 2026-12-13 (Phase 1 done; Phase 2 pending)
+
+Verified on the Pixel_9a emulator (first visual run of the redesign): Home, Spotlight, Search +
+results, Library, Local, Octave detail, playback, old-style Now Playing all render with real data;
+0 crashes in logcat. `:composeApp:jvmTest` 204/204. See `docs/test-report.md` update.
+
+Fixed in this pass:
+
+- **Build after moving the workspace:** `assembleDebug` failed with absolute paths from the old
+  checkout (`/home/stanley/Projects/OCTAVE/...`) baked into `.gradle` + module `build/` caches.
+  Clean those (and use `--no-configuration-cache` once) after any move of this tree.
+- **Spotlight Pinned** was hardcoded empty. It now lists the liked albums/playlists (`Pin` on a
+  detail page is the like toggle; `SpotlightItems.toPinnedSpotlightItems`, TDD-covered).
+- **Spotlight Play/Shuffle** were never wired. Cards now carry `playEndpoint`; Play/Shuffle go
+  through `BaseViewModel.playFromEndpoint` with YouTube's shuffle params
+  (`SpotlightItem.resolvePlayEndpoint`); cards with no endpoint (local playlists) open their page.
+- **No mini-player on pushed destinations** (search results, detail, profile played invisibly).
+  `OctaveMiniPlayerBar` is now shared by the shell and an `App.kt` overlay on non-shell
+  destinations (phone only, hidden on the shell itself and in fullscreen).
+- **Light theme was ignored** by the Octave routes (`isDark = true` hardcoded). `ArtworkPalette`
+  gained light builds (`build`/`buildImmersive(isDark)`, `neutralLight`) and routes read the app
+  theme via `isDarkAppTheme()`.
+- **Update dialog:** the GitHub check now queries the fork (`ATLAS-DEV78423/Octave-Android`)
+  instead of upstream SimpMusic, which Octave is permanently "behind" — it nagged on every launch
+  and offered to replace Octave with upstream. Fork has no release yet, so no dialog until it does.
+  This change is in the `core` submodule (`Ytmusic.kt`) and needs its own commit there.
+- **Spotlight actions clipped behind the mini-player:** the shell reserved 64+64dp for dock +
+  mini-player; the real chrome is dock 64+2×12 lift, mini bar 52+8, plus the navigation-bar inset.
+- Detail track rows: duration now always has a gap before it (long titles ran into the time).
+
+Phase 2 (same day, done): Library Songs now merge `SongRepository.getAllSongs` and Artists merge
+`ArtistRepository.getFollowedArtists()` (both new `LibraryViewModel` flows) with the recently-added
+feed. Search idle shows the real Charts row (Home chart playlists → playlist page; the chart parser
+carries no previous-rank/movement data, so the built `OctaveChartScreen` was deleted rather than
+fed invented badges) and the Genres grid (mood sections → `OctaveGenreScreen`, refactored to the
+generic localised shelves the backend actually returns; song-shelf entries play via the shared
+player). The Octave profile gained a gated **Listening** group: Mix for You when signed in to
+YouTube, Analytics when local tracking is on — the same gates the old bottom bars used. Dead code
+deleted: the Octave settings screen and the whole standalone Octave player (`ui/player/`, the app
+keeps the feature-complete player with its styles/lyrics/queue/comments). Tablet/desktop shell,
+shared-element transitions and swipe gestures remain deferred.

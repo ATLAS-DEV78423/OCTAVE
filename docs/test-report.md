@@ -47,3 +47,55 @@ artwork, fallback artist).
   folder was actually scanned and no file was actually played.
 - The local queue is intentionally not saved for restart; a content:// id in the recent-songs
   store would point at a file that may have moved.
+
+## Update — 2026-12-13 (debug pass, Phase 1)
+
+The workspace had moved (`~/Projects/OCTAVE` → USB `STANLEY/OCTAVE`), which poisoned the Gradle
+caches with absolute paths from the old location: `:androidApp:assembleDebug` failed in
+`:androidApp:mergeLibDexDebug`, then in the stale `executionHistory.bin`. Deleting the project
+`.gradle/` and every module `build/` and rebuilding with `--no-configuration-cache` fixed it —
+no app code was wrong. Clean those caches after any future move of this tree.
+
+| Check | Result |
+|---|---|
+| `./gradlew :composeApp:jvmTest` | **204 tests, 0 failures, 0 skipped** (191 baseline + 13 new: pinned mapping, play-endpoint resolution, light palette) |
+| `./gradlew :domain:jvmTest --tests '*TrackToGenericMediaItemTest*'` | pass (the untracked test now in the tree) |
+| `./gradlew :composeApp:compileAndroidMain` | pass |
+| `./gradlew :androidApp:assembleDebug` | pass (after cache clean) |
+| Emulator (Pixel_9a, x86_64 debug APK) | **run this time** — see below |
+
+Emulator flows verified with screenshots and logcat (0 `FATAL EXCEPTION`):
+
+- Launch lands on Spotlight; **no upstream update dialog** (check repointed to the fork repo,
+  which 404s until it publishes a release).
+- Spotlight **Play** starts the front card (Tamil Hits → first track, media session PLAYING);
+  Play/Shuffle sit clear of the mini-player after the bottom-space fix.
+- Detail **Pin** (like) → Spotlight **Pinned** segment now shows the pinned playlist
+  (previously hardcoded empty).
+- **Mini-player overlay** appears on detail and search-results pages while playing.
+- **Light theme**: Settings → Theme → Light recolours the Octave shell (Home verified light
+  with readable text; palette contrast covered by unit tests).
+- Detail rows: duration no longer touches long titles.
+
+Not verified: real phone hardware (emulator only); tablet/desktop shells (unchanged);
+local-folder import/playback on device (Local tab empty-state seen; no folder scanned);
+playback correctness beyond media-session state + audible-emulator smoke; Phase 2 items
+(all-songs Library source, Search charts/genres wiring, Mix/Analytics phone entry points).
+
+## Update — 2026-12-13, Phase 2 (verified on the user's phone)
+
+Phase 2 added: Library Songs/Artists merged from `getAllSongs`/`getFollowedArtists` (new
+`LibraryViewModel` flows, Koin `ArtistRepository` injected); Search idle Charts row and Genres
+grid fed from the Home chart and mood data, genre page wired to `OctaveGenreScreen` (generic
+shelves); gated Mix-for-You/Analytics rows on the Octave profile; dead Octave settings and
+standalone player screens deleted (chart screen deleted too — no previous-rank data exists).
+
+| Check | Result |
+|---|---|
+| `./gradlew :composeApp:jvmTest` | **202 tests, 0 failures** (Phase 1's 204 − 11 in the deleted dead screens' tests + 9 new: library merge, chart/genre cards, genre sections, profile gates) |
+| `./gradlew :androidApp:assembleDebug` | pass |
+| User's phone (CPH2219, fresh `.dev` install — old `.dev` build uninstalled with permission; the release app untouched) | Search idle shows Charts + Genres with real data; genre page loads hero + shelves; chart tap opens the ranked playlist; Library Songs lists the played song, Artists shows its (correct) empty state; profile renders gated groups correctly when signed out; 0 crashes |
+
+Not verified on device: the Analytics profile row appearing (needs local tracking toggled on in
+Settings — gate logic is unit-tested); Mix-for-You row (needs a YouTube sign-in); tapping a
+genre song card to play it; local-folder import on hardware.
