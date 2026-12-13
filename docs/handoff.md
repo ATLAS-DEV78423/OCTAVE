@@ -165,5 +165,10 @@ generic localised shelves the backend actually returns; song-shelf entries play 
 player). The Octave profile gained a gated **Listening** group: Mix for You when signed in to
 YouTube, Analytics when local tracking is on — the same gates the old bottom bars used. Dead code
 deleted: the Octave settings screen and the whole standalone Octave player (`ui/player/`, the app
-keeps the feature-complete player with its styles/lyrics/queue/comments). Tablet/desktop shell,
-shared-element transitions and swipe gestures remain deferred.
+keeps the feature-complete player with its styles/lyrics/queue/comments).
+
+Later the same day: an **Offline** Library filter merges downloaded songs with local-folder
+tracks, and its Shuffle button plays one truly shuffled mixed queue (`offlineShuffleQueue`;
+downloaded tracks resolve offline from the download cache). The queue surfaces got a visual
+cleanup only (`SheetSurface`, queue count, drag handles, pill labels — no ordering logic
+touched). Tablet/desktop shell, shared-element transitions and swipe gestures remain deferred.

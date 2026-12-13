@@ -99,3 +99,22 @@ standalone player screens deleted (chart screen deleted too — no previous-rank
 Not verified on device: the Analytics profile row appearing (needs local tracking toggled on in
 Settings — gate logic is unit-tested); Mix-for-You row (needs a YouTube sign-in); tapping a
 genre song card to play it; local-folder import on hardware.
+
+## Update — 2026-12-13, Offline tab + queue cleanup
+
+Library gained an **Offline** filter merging downloaded songs with local-folder tracks
+(`LibraryData.offline`); its Shuffle button plays one truly shuffled mixed queue
+(`offlineShuffleQueue`, downloaded tracks resolve offline from the download cache, local tracks
+play as files; queue named "Offline" via a new `playLocalQueue` name parameter). Queue cleanup
+(visual only, no ordering/tap logic touched): `QueueBottomSheet` now uses `SheetSurface`, shows
+the queue count, both queue lists show drag handles, and the Apple Music queue pills gained
+content descriptions.
+
+| Check | Result |
+|---|---|
+| `./gradlew :composeApp:jvmTest` | **207 tests, 0 failures** (+3 offline-shuffle, +2 offline-merge) |
+| `./gradlew :composeApp:compileAndroidMain` | pass |
+
+Not verified on device (phone disconnected during this pass): the Offline pill rendering and
+tapping Shuffle with real downloaded + local tracks; queue sheet visuals. Both are covered by
+unit tests for the queue-building logic; the visuals use existing components unchanged.
