@@ -124,3 +124,15 @@ random mixed queue (media session PLAYING, first track a random local file, queu
 `FATAL EXCEPTION` in logcat was inside the `uiautomator dump` tool's own process). The Classic queue
 sheet's `SheetSurface` rendering was not separately screenshot-verified (default player style
 is Apple Music; the flat fallback is the previous card unchanged).
+
+## Update — 2026-12-13, search pill keyboard gap fix
+
+Reported on-device: tapping the dock search button made the search pill jump too high,
+leaving a large gap above the keyboard. Root cause was the default `adjustPan` soft-input
+mode panning the whole window while Compose also padded by the IME inset (double lift;
+drawn content sat ~550px above its layout bounds, confirmed by OCR vs accessibility bounds
+on the phone). Fixed with `android:windowSoftInputMode="adjustResize"` on `MainActivity`,
+plus canonical inset handling in `OctaveShell` (static status/cutout padding on the root;
+`windowInsetsPadding(ime ∪ navigationBars)` on the dock column instead of manual
+`getBottom()` math). Verified on the phone: morph field now sits directly above the keyboard
+(OCR positions match layout bounds), collapsed dock unchanged, 0 app crashes, 207/207 tests.
