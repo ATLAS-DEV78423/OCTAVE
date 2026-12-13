@@ -115,6 +115,12 @@ content descriptions.
 | `./gradlew :composeApp:jvmTest` | **207 tests, 0 failures** (+3 offline-shuffle, +2 offline-merge) |
 | `./gradlew :composeApp:compileAndroidMain` | pass |
 
-Not verified on device (phone disconnected during this pass): the Offline pill rendering and
-tapping Shuffle with real downloaded + local tracks; queue sheet visuals. Both are covered by
-unit tests for the queue-building logic; the visuals use existing components unchanged.
+Verified on the user's phone (CPH2219) in a follow-up pass: seeded local files
+(`Music/OctaveTest/`, incl. three generated WAVs) scanned into the Local tab (1,462 tracks);
+two songs downloaded in-app (DB `downloadState=3` for both Dilruba versions); Library →
+**Offline** renders the merged list with the Shuffle pill; tapping Shuffle started a truly
+random mixed queue (media session PLAYING, first track a random local file, queue named
+"Offline"); the Apple Music queue shows the new drag handles. 0 app crashes (the one
+`FATAL EXCEPTION` in logcat was inside the `uiautomator dump` tool's own process). The Classic queue
+sheet's `SheetSurface` rendering was not separately screenshot-verified (default player style
+is Apple Music; the flat fallback is the previous card unchanged).
