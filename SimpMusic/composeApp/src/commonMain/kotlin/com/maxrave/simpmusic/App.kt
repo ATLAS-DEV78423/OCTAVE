@@ -10,6 +10,7 @@ import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -64,6 +65,7 @@ import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.window.core.layout.WindowSizeClass.Companion.WIDTH_DP_MEDIUM_LOWER_BOUND
+import com.maxrave.common.Config
 import com.maxrave.common.LibraryChipType
 import com.maxrave.domain.data.player.GenericMediaItem
 import com.maxrave.domain.manager.DataStoreManager
@@ -85,7 +87,10 @@ import com.maxrave.simpmusic.ui.component.LocalAppDialogOpen
 import com.maxrave.simpmusic.ui.component.LocalNowPlayingOpen
 import com.maxrave.simpmusic.ui.component.LocalUserStarted
 import com.maxrave.simpmusic.ui.icon.ArrowForwardIos
+import com.maxrave.simpmusic.ui.icon.KeyboardArrowDown
+import androidx.compose.ui.graphics.graphicsLayer
 import com.maxrave.simpmusic.ui.icon.SimpIcons
+import kotlinx.coroutines.delay
 import com.maxrave.simpmusic.ui.navigation.destination.home.AnalyticsDestination
 import com.maxrave.simpmusic.ui.navigation.destination.home.HomeDestination
 import com.maxrave.simpmusic.ui.navigation.destination.home.NotificationDestination
@@ -100,8 +105,11 @@ import com.maxrave.simpmusic.ui.navigation.destination.list.PlaylistDestination
 import com.maxrave.simpmusic.ui.navigation.destination.player.FullscreenDestination
 import com.maxrave.simpmusic.ui.navigation.destination.search.SearchDestination
 import com.maxrave.simpmusic.ui.navigation.graph.AppNavigationGraph
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.windowInsetsPadding
 import com.maxrave.simpmusic.ui.octave.GlassTier
-import com.maxrave.simpmusic.ui.player.OctaveNowPlayingSheet
+import com.maxrave.simpmusic.ui.octave.OctaveMiniPlayerBar
 import com.maxrave.simpmusic.ui.screen.MiniPlayer
 import com.maxrave.simpmusic.ui.screen.other.UnofficialBuildScreen
 import com.maxrave.simpmusic.ui.screen.player.NowPlayingScreen
@@ -817,6 +825,27 @@ fun App(
                                     }
                                     if (!isDesktopShell) {
                                         tabletMiniPlayer(Modifier.padding(innerPadding).align(Alignment.BottomCenter))
+                                        // The Octave shell carries its mini player inside its own page;
+                                        // every pushed destination (search results, detail, profile)
+                                        // has no chrome, so the same bar floats over it here. On the
+                                        // shell destination itself this stays hidden to avoid two bars.
+                                        if (useOctavePhone &&
+                                            isShowMiniPlayer &&
+                                            !isInFullscreen &&
+                                            navBackStackEntry?.destination?.hierarchy?.any {
+                                                it.hasRoute(OctaveDestination::class)
+                                            } != true
+                                        ) {
+                                            OctaveMiniPlayerBar(
+                                                sharedViewModel = viewModel,
+                                                backdrop = backdrop,
+                                                tier = GlassTier.FLAT,
+                                                onOpenNowPlaying = { isShowNowPlaylistScreen = true },
+                                                modifier =
+                                                    Modifier.align(Alignment.BottomCenter)
+                                                        .windowInsetsPadding(WindowInsets.navigationBars),
+                                            )
+                                        }
                                     }
                                 }
                             }
@@ -915,6 +944,36 @@ fun App(
                     }
                 }
 
+                // Pre-warm the player shell after each track starts: composing it hidden at
+                // 1dp pays the first-composition cost (pager, surfaces, class loading) while
+                // the user is still looking at the list, so tapping the mini player only
+                // animates a hierarchy that already exists.
+                var warmPlayer by remember { mutableStateOf(false) }
+                val warmVideoId = nowPlayingData?.mediaItem?.mediaId
+                LaunchedEffect(warmVideoId) {
+                    if (!isShowNowPlaylistScreen && !warmVideoId.isNullOrEmpty()) {
+                        warmPlayer = true
+                        delay(1500)
+                        warmPlayer = false
+                    }
+                }
+                if (warmPlayer && !isShowNowPlaylistScreen && !isTabletLandscape) {
+                    Box(
+                        Modifier
+                            .size(1.dp)
+                            .graphicsLayer { alpha = 0f },
+                    ) {
+                        ForceDarkContent {
+                            NowPlayingScreenContent(
+                                navController = navController,
+                                sharedViewModel = viewModel,
+                                isExpanded = false,
+                                dismissIcon = SimpIcons.KeyboardArrowDown,
+                            ) {}
+                        }
+                    }
+                }
+
                 if (sleepTimerState.isDone) {
                     Logger.w("MainActivity", "Sleep Timer Done: $sleepTimerState")
                     AlertDialog(
@@ -968,7 +1027,7 @@ fun App(
                                 onClick = {
                                     shouldShowUpdateDialog = false
                                     viewModel.showedUpdateDialog = false
-                                    openUrl("https://simpmusic.org/download")
+                                    openUrl(Config.OCTAVE_RELEASES_URL)
                                 },
                             ) {
                                 Text(

@@ -1,13 +1,13 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest197620208061150107.xml:2:13-83
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest197620208061150107.xml:2:13-83
+ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest17718322049057384816.xml:2:13-83
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest17718322049057384816.xml:2:13-83
 	package
-		INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest197620208061150107.xml
+		INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest17718322049057384816.xml
 	xmlns:android
-		ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest197620208061150107.xml:2:23-81
+		ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest17718322049057384816.xml:2:23-81
 uses-sdk
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest197620208061150107.xml reason: use-sdk injection requested
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest197620208061150107.xml
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest17718322049057384816.xml reason: use-sdk injection requested
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest17718322049057384816.xml
 	android:minSdkVersion
-		INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest197620208061150107.xml
+		INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/lyricsService/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest17718322049057384816.xml

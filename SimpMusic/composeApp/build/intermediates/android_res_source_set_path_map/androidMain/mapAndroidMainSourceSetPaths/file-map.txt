@@ -1,6 +1,6 @@
-com.maxrave.simpmusic.composeapp.composeApp-androidMain-0 /home/stanley/Projects/OCTAVE/SimpMusic/composeApp/build/generated/aboutLibraries/androidMain/res
-com.maxrave.simpmusic.composeapp.composeApp-androidMain-1 /home/stanley/Projects/OCTAVE/SimpMusic/composeApp/build/generated/updated_navigation_xml/androidMain/res
-com.maxrave.simpmusic.composeapp.composeApp-packageAndroidMainResources-2 /home/stanley/Projects/OCTAVE/SimpMusic/composeApp/build/intermediates/incremental/androidMain/packageAndroidMainResources/merged.dir
-com.maxrave.simpmusic.composeapp.composeApp-packageAndroidMainResources-3 /home/stanley/Projects/OCTAVE/SimpMusic/composeApp/build/intermediates/incremental/androidMain/packageAndroidMainResources/stripped.dir
-com.maxrave.simpmusic.composeapp.composeApp-packageAndroidMainResources-4 /home/stanley/Projects/OCTAVE/SimpMusic/composeApp/build/intermediates/packaged_res/androidMain/packageAndroidMainResources/res
+com.maxrave.simpmusic.composeapp.composeApp-androidMain-0 /run/media/stanley/STANLEY/OCTAVE/SimpMusic/composeApp/build/generated/aboutLibraries/androidMain/res
+com.maxrave.simpmusic.composeapp.composeApp-androidMain-1 /run/media/stanley/STANLEY/OCTAVE/SimpMusic/composeApp/build/generated/updated_navigation_xml/androidMain/res
+com.maxrave.simpmusic.composeapp.composeApp-packageAndroidMainResources-2 /run/media/stanley/STANLEY/OCTAVE/SimpMusic/composeApp/build/intermediates/incremental/androidMain/packageAndroidMainResources/merged.dir
+com.maxrave.simpmusic.composeapp.composeApp-packageAndroidMainResources-3 /run/media/stanley/STANLEY/OCTAVE/SimpMusic/composeApp/build/intermediates/incremental/androidMain/packageAndroidMainResources/stripped.dir
+com.maxrave.simpmusic.composeapp.composeApp-packageAndroidMainResources-4 /run/media/stanley/STANLEY/OCTAVE/SimpMusic/composeApp/build/intermediates/packaged_res/androidMain/packageAndroidMainResources/res
 gradleHome-0 /home/stanley/.gradle

@@ -1,24 +1,24 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:2:1-10:12
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:2:1-10:12
+ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:2:1-10:12
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:2:1-10:12
 	package
-		INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml
+		INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml
 	xmlns:android
-		ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:2:11-69
+		ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:2:11-69
 application
-ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:4:5-8:19
+ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:4:5-8:19
 meta-data#com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME
-ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:5:9-7:70
+ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:5:9-7:70
 	android:value
-		ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:7:13-67
+		ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:7:13-67
 	android:name
-		ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:6:13-93
+		ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml:6:13-93
 uses-sdk
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml
 	android:targetSdkVersion
-		INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml
+		INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml
+		INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/cast/src/main/AndroidManifest.xml

@@ -1,8 +1,0 @@
-{
-  "locationBySourceSetName": {
-    "appleMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/classes/kotlin/metadata/appleMain/klib/autoEqService_appleMain",
-    "commonMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/classes/kotlin/metadata/commonMain",
-    "iosMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/classes/kotlin/metadata/iosMain/klib/autoEqService_iosMain",
-    "nativeMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/service/autoEqService/build/classes/kotlin/metadata/nativeMain/klib/autoEqService_nativeMain"
-  }
-}

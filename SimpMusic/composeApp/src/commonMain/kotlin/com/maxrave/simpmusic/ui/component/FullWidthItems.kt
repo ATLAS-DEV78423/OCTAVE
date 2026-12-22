@@ -340,12 +340,7 @@ fun SongFullWidthItems(
                                 },
                         ) {
                             Row {
-                                Icon(
-                                    imageVector = SimpIcons.DownloadForOffline,
-                                    tint = contentColor,
-                                    contentDescription = "",
-                                    modifier = Modifier.size(16.dp).padding(2.dp),
-                                )
+                                DownloadedTick(modifier = Modifier.padding(2.dp))
                                 Spacer(modifier = Modifier.width(4.dp))
                             }
                         }

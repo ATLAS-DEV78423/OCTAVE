@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -32,8 +33,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.derivedStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -46,7 +50,11 @@ import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.LocalIndication
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.maxrave.domain.data.entities.DownloadState
 import com.maxrave.domain.extension.now
+import com.maxrave.simpmusic.ui.component.DownloadedTick
+import com.maxrave.simpmusic.ui.component.rememberSongDownloadState
+import com.maxrave.simpmusic.ui.media.timeLabel
 import com.maxrave.simpmusic.ui.octave.OctaveAccentPill
 import com.maxrave.simpmusic.ui.octave.OctaveArtwork
 import com.maxrave.simpmusic.ui.octave.OctaveEmptyState
@@ -75,10 +83,35 @@ fun OctaveHomeScreen(
     onOpenMore: ((HomeSection) -> Unit)? = null,
     onOpenSettings: (() -> Unit)? = null,
     bottomPadding: Dp = 0.dp,
+    onLoadMore: (() -> Unit)? = null,
+    onPlaySong: ((HomeCard) -> Unit)? = null,
 ) {
     var refreshing by remember { mutableStateOf(false) }
     LaunchedEffect(loading) {
         if (refreshing && !loading) refreshing = false
+    }
+
+    // Pagination: the backend feed continues past the first page (the ViewModel's
+    // continuation), and the classic Home loads the next shelves at the end of the list.
+    val listState = rememberLazyListState()
+    val currentOnLoadMore by rememberUpdatedState(onLoadMore)
+    var loadMoreForCount by remember { mutableIntStateOf(-1) }
+    val shouldPaginate by
+        remember {
+            derivedStateOf {
+                val info = listState.layoutInfo
+                info.totalItemsCount > 0 &&
+                    (info.visibleItemsInfo.lastOrNull()?.index ?: -1) >= info.totalItemsCount - 3
+            }
+        }
+    LaunchedEffect(shouldPaginate) {
+        if (shouldPaginate &&
+            currentOnLoadMore != null &&
+            loadMoreForCount != listState.layoutInfo.totalItemsCount
+        ) {
+            loadMoreForCount = listState.layoutInfo.totalItemsCount
+            currentOnLoadMore?.invoke()
+        }
     }
 
     PullToRefreshBox(
@@ -93,6 +126,7 @@ fun OctaveHomeScreen(
         state = rememberPullToRefreshState(),
     ) {
         LazyColumn(
+            state = listState,
             contentPadding = PaddingValues(bottom = OctaveSpacing.xl + bottomPadding),
         ) {
             item {
@@ -181,16 +215,84 @@ fun OctaveHomeScreen(
                                     },
                             )
                         }
-                        item(key = "row-$index") {
-                            HomeRow(
-                                cards = section.cards,
-                                onOpenCard = onOpenCard,
-                            )
+                        if (section.isSongShelf) {
+                            item(key = "songs-$index") {
+                                SongRows(
+                                    cards = section.cards,
+                                    onPlaySong = onPlaySong,
+                                )
+                            }
+                        } else {
+                            item(key = "row-$index") {
+                                HomeRow(
+                                    cards = section.cards,
+                                    onOpenCard = onOpenCard,
+                                )
+                            }
                         }
                         item(key = "spacer-$index") {
                             Spacer(Modifier.height(OctaveSpacing.lg))
                         }
                     }
+            }
+        }
+    }
+}
+
+/** A song-list shelf (Quick picks and kin): compact track rows instead of cover cards. */
+@Composable
+private fun SongRows(
+    cards: List<HomeCard>,
+    onPlaySong: ((HomeCard) -> Unit)?,
+) {
+    val colors = OctaveTheme.colors
+    Column {
+        cards.forEach { card ->
+            val downloadState = rememberSongDownloadState(card.videoId)
+            Row(
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .clickable(enabled = onPlaySong != null) { onPlaySong?.invoke(card) }
+                        .padding(horizontal = OctaveSpacing.screenMargin, vertical = 6.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                OctaveArtwork(
+                    model = card.coverUrl,
+                    contentDescription = card.title,
+                    shape = RoundedCornerShape(10.dp),
+                    modifier = Modifier.size(48.dp),
+                )
+                Spacer(Modifier.width(OctaveSpacing.sm))
+                Column(Modifier.weight(1f)) {
+                    Text(
+                        text = card.title,
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = colors.onBackground,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                    card.subtitle?.let { subtitle ->
+                        Text(
+                            text = subtitle,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = colors.onBackgroundSecondary,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
+                }
+                if (downloadState == DownloadState.STATE_DOWNLOADED) {
+                    DownloadedTick()
+                    Spacer(Modifier.width(OctaveSpacing.xs))
+                }
+                card.durationSeconds?.let { seconds ->
+                    Text(
+                        text = timeLabel(seconds),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = colors.onBackgroundSecondary,
+                    )
+                }
             }
         }
     }

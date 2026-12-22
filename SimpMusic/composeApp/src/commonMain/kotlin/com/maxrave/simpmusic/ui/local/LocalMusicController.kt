@@ -13,6 +13,12 @@ interface LocalMusicController {
     val scanning: StateFlow<Boolean>
     val error: StateFlow<String?>
 
+    /** Whether the app may read the device music library (MediaStore) without a folder pick. */
+    val audioAccessGranted: StateFlow<Boolean>
+
+    /** Asks for device-music access; granting it scans the library on its own. */
+    fun requestAudioAccess()
+
     /** Persists read access to [treeUri], then rescans that folder. */
     fun importFolder(treeUri: String)
 

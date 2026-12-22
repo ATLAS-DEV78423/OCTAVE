@@ -1,8 +1,0 @@
-{
-  "buildPath": ":",
-  "projectPath": ":domain",
-  "moduleId": {
-    "groupId": "SimpMusic",
-    "moduleId": "domain"
-  }
-}

@@ -18,30 +18,13 @@ data class DetailUi(
 ) {
     val headerSubtitle: String? get() = subtitle ?: owner
 
-    /** Type, year (album) or owner (playlist), track count, length, explicit. */
+    /** Track count and total length only — kind, owner/year and explicit were noise next to the title. */
     val chips: List<String>
         get() =
             buildList {
-                add(kind.detailLabel)
-                when {
-                    kind == MediaKind.ALBUM -> year?.let { add(it.toString()) }
-                    else -> owner?.takeIf { it.isNotBlank() }?.let { add(it) }
-                }
                 if (tracks.isNotEmpty()) {
                     add(if (tracks.size == 1) "1 song" else "${tracks.size} songs")
                 }
                 totalTimeLabel(tracks).takeIf { it.isNotEmpty() }?.let { add(it) }
-                if (tracks.any { it.explicit }) add("Explicit")
             }
 }
-
-val MediaKind.detailLabel: String
-    get() =
-        when (this) {
-            MediaKind.ALBUM -> "Album"
-            MediaKind.PLAYLIST -> "Playlist"
-            MediaKind.ARTIST -> "Artist"
-            MediaKind.SONG -> "Song"
-            MediaKind.PODCAST -> "Podcast"
-            MediaKind.EPISODE -> "Episode"
-        }

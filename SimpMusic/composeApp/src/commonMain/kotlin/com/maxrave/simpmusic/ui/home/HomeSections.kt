@@ -15,6 +15,7 @@ data class HomeCard(
     val browseId: String? = null,
     val playlistId: String? = null,
     val videoId: String? = null,
+    val durationSeconds: Int? = null,
 )
 
 /** One shelf row on Home. */
@@ -23,6 +24,8 @@ data class HomeSection(
     val subtitle: String?,
     val cards: List<HomeCard>,
     val moreBrowseId: String? = null,
+    /** Song-list shelves (Quick picks and kin) render as track rows, not cover cards. */
+    val isSongShelf: Boolean = false,
 )
 
 /** How many cards one shelf renders before "More". */
@@ -59,6 +62,7 @@ fun List<HomeItem>.toHomeSections(maxCards: Int = HOME_SHELF_CARDS): List<HomeSe
                 subtitle = shelf.subtitle?.takeIf { it.isNotBlank() },
                 cards = cards,
                 moreBrowseId = shelf.moreEndpoint?.browseId,
+                isSongShelf = shelf.itemsPerColumn != null,
             )
         }
     }
@@ -90,5 +94,6 @@ private fun com.maxrave.domain.data.model.home.Content.toHomeCard(): HomeCard? {
         browseId = browseId,
         playlistId = playlist,
         videoId = video,
+        durationSeconds = durationSeconds,
     )
 }

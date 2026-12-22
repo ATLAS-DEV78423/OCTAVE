@@ -1,8 +1,0 @@
-{
-  "buildPath": ":",
-  "projectPath": ":spotify",
-  "moduleId": {
-    "groupId": "SimpMusic",
-    "moduleId": "spotify"
-  }
-}

@@ -1,13 +1,13 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml:2:1-4:12
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml:2:1-4:12
+ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml:2:1-4:12
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml:2:1-4:12
 	package
-		INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml
+		INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml
 	xmlns:android
-		ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml:2:11-69
+		ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml:2:11-69
 uses-sdk
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml
+		INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/service/ktorExt/src/androidMain/AndroidManifest.xml

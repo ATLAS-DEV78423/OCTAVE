@@ -97,6 +97,7 @@ interface MediaPlayerHandler {
     fun playLocalQueue(
         tracks: List<Track>,
         startIndex: Int = 0,
+        queueName: String = "On this device",
     ) {
         // Optional for players (Desktop) that do not surface a local queue.
     }

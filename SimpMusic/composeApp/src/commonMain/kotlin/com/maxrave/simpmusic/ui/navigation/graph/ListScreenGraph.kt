@@ -1,5 +1,10 @@
 package com.maxrave.simpmusic.ui.navigation.graph
 
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -37,7 +42,18 @@ fun NavGraphBuilder.listScreenGraph(
     // With the Octave shell behind it (the phone experience) a card opens the Octave
     // detail page, so the page matches the card that opened it. Everywhere else the
     // previous screens stay, because they draw chrome those layouts still rely on.
-    screen<AlbumDestination> { entry ->
+    // Detail pages enter with a shorter, partial slide: the NavHost default slides both
+    // full screens for 300ms, which is most of the perceived open lag on this page.
+    val detailEnter =
+        fadeIn(tween(180)) + slideInHorizontally(tween(180)) { -it / 3 }
+    val detailExit =
+        fadeOut(tween(120)) + slideOutHorizontally(tween(120)) { it / 3 }
+    screen<AlbumDestination>(
+        enterTransition = detailEnter,
+        exitTransition = detailExit,
+        popEnterTransition = detailEnter,
+        popExitTransition = detailExit,
+    ) { entry ->
         val data = entry.toRoute<AlbumDestination>()
         ForceDarkContent {
             if (backdrop != null) {
@@ -92,7 +108,12 @@ fun NavGraphBuilder.listScreenGraph(
             title = data.title,
         )
     }
-    screen<PlaylistDestination> { entry ->
+    screen<PlaylistDestination>(
+        enterTransition = detailEnter,
+        exitTransition = detailExit,
+        popEnterTransition = detailEnter,
+        popExitTransition = detailExit,
+    ) { entry ->
         val data = entry.toRoute<PlaylistDestination>()
         ForceDarkContent {
             if (backdrop != null) {

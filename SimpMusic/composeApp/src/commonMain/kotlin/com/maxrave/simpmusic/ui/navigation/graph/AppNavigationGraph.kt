@@ -47,9 +47,18 @@ import com.maxrave.simpmusic.ui.profile.OctaveProfileRoute
 import com.maxrave.simpmusic.viewModel.SharedViewModel
 
 internal inline fun <reified T : Any> NavGraphBuilder.screen(
+    enterTransition: androidx.compose.animation.EnterTransition? = null,
+    exitTransition: androidx.compose.animation.ExitTransition? = null,
+    popEnterTransition: androidx.compose.animation.EnterTransition? = null,
+    popExitTransition: androidx.compose.animation.ExitTransition? = null,
     crossinline content: @Composable (NavBackStackEntry) -> Unit,
 ) {
-    composable<T> { entry ->
+    composable<T>(
+        enterTransition = enterTransition?.let { transition -> { transition } },
+        exitTransition = exitTransition?.let { transition -> { transition } },
+        popEnterTransition = popEnterTransition?.let { transition -> { transition } },
+        popExitTransition = popExitTransition?.let { transition -> { transition } },
+    ) { entry ->
         if (getPlatform() == Platform.Android) {
             // Predictive back scales the destination. Its background must move with it.
             Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
@@ -120,6 +129,9 @@ fun AppNavigationGraph(
             OctaveSearchRoute(
                 navController = navController,
                 initialQuery = dest.query,
+                backdrop = backdrop,
+                tier = glassTier,
+                sharedViewModel = sharedViewModel,
             )
         }
         screen<LibraryDestination> {

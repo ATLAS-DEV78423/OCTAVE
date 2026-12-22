@@ -20,6 +20,7 @@ class HomeSectionsTest {
         artists: List<Artist>? = null,
         description: String? = null,
         thumbnails: List<Thumbnail> = emptyList(),
+        durationSeconds: Int? = null,
     ) = Content(
         album = album,
         artists = artists,
@@ -31,6 +32,7 @@ class HomeSectionsTest {
         title = title,
         videoId = videoId,
         views = null,
+        durationSeconds = durationSeconds,
     )
 
     private fun shelf(
@@ -38,7 +40,14 @@ class HomeSectionsTest {
         subtitle: String? = null,
         contents: List<Content?> = emptyList(),
         more: HomeItem.MoreEndpoint? = null,
-    ) = HomeItem(contents = contents, title = title, subtitle = subtitle, moreEndpoint = more)
+        itemsPerColumn: Int? = null,
+    ) = HomeItem(
+        contents = contents,
+        title = title,
+        subtitle = subtitle,
+        moreEndpoint = more,
+        itemsPerColumn = itemsPerColumn,
+    )
 
     @Test
     fun greetingFollowsTheTimeOfDay() {
@@ -243,5 +252,34 @@ class HomeSectionsTest {
     @Test
     fun anEmptyFeedProducesNoSections() {
         assertTrue(emptyList<HomeItem>().toHomeSections().isEmpty())
+    }
+
+    @Test
+    fun aSongListShelfIsFlaggedAndKeepsDurations() {
+        val section =
+            listOf(
+                shelf(
+                    contents =
+                        listOf(
+                            card(title = "Quick", videoId = "v1", durationSeconds = 187),
+                            card(title = "Picks", videoId = "v2", durationSeconds = null),
+                        ),
+                    itemsPerColumn = 4,
+                ),
+            ).toHomeSections()
+                .single()
+
+        assertTrue(section.isSongShelf)
+        assertEquals(listOf(187, null), section.cards.map { it.durationSeconds })
+    }
+
+    @Test
+    fun aCardShelfIsNotFlaggedAsSongs() {
+        val section =
+            listOf(shelf(contents = listOf(card(title = "Mix", playlistId = "PL1"))))
+                .toHomeSections()
+                .single()
+
+        assertEquals(false, section.isSongShelf)
     }
 }

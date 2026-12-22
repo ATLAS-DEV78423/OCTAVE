@@ -1,13 +1,13 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest8977873445932231858.xml:2:13-83
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest8977873445932231858.xml:2:13-83
+ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest6648373790385622136.xml:2:13-83
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest6648373790385622136.xml:2:13-83
 	package
-		INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest8977873445932231858.xml
+		INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest6648373790385622136.xml
 	xmlns:android
-		ADDED from /home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest8977873445932231858.xml:2:23-81
+		ADDED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest6648373790385622136.xml:2:23-81
 uses-sdk
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest8977873445932231858.xml reason: use-sdk injection requested
-INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest8977873445932231858.xml
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest6648373790385622136.xml reason: use-sdk injection requested
+INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest6648373790385622136.xml
 	android:minSdkVersion
-		INJECTED from /home/stanley/Projects/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest8977873445932231858.xml
+		INJECTED from /run/media/stanley/STANLEY/OCTAVE/SimpMusic/core/domain/build/intermediates/tmp/ProcessLibraryManifest/tempAndroidManifest6648373790385622136.xml

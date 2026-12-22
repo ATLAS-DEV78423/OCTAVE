@@ -695,7 +695,7 @@ internal val Res.string.blog_notification_title: StringResource by lazy {
       ))
     }
 
-@delegate:ResourceContentHash(-1_158_062_200)
+@delegate:ResourceContentHash(115_120_835)
 internal val Res.string.blog_promo_message: StringResource by lazy {
       StringResource("string:blog_promo_message", "blog_promo_message", setOf(
         ResourceItem(setOf(LanguageQualifier("de"), ), "${MD}values-de/strings.commonMain.cvr", 6560, 346),
@@ -707,7 +707,7 @@ internal val Res.string.blog_promo_message: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("sv"), ), "${MD}values-sv/strings.commonMain.cvr", 6246, 298),
         ResourceItem(setOf(LanguageQualifier("uk"), ), "${MD}values-uk/strings.commonMain.cvr", 9331, 434),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 6727, 374),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 7544, 250),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 7544, 246),
       ))
     }
 
@@ -733,7 +733,7 @@ internal val Res.string.blog_promo_title: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7102, 100),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2263, 60),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5048, 64),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 7795, 60),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 7791, 60),
       ))
     }
 
@@ -757,105 +757,105 @@ internal val Res.string.bpm: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("uk"), ), "${MD}values-uk/strings.commonMain.cvr", 9851, 15),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7203, 35),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5113, 31),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 7856, 15),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 7852, 15),
       ))
     }
 
 @delegate:ResourceContentHash(746_151_370)
 internal val Res.string.browser_login_busy: StringResource by lazy {
       StringResource("string:browser_login_busy", "browser_login_busy", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 7872, 138),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 7868, 138),
       ))
     }
 
 @delegate:ResourceContentHash(-952_862_232)
 internal val Res.string.browser_login_description: StringResource by lazy {
       StringResource("string:browser_login_description", "browser_login_description", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8011, 185),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8007, 185),
       ))
     }
 
 @delegate:ResourceContentHash(1_920_288_709)
 internal val Res.string.browser_login_found: StringResource by lazy {
       StringResource("string:browser_login_found", "browser_login_found", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8197, 63),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8193, 63),
       ))
     }
 
 @delegate:ResourceContentHash(-931_840_713)
 internal val Res.string.browser_login_full_disk_access: StringResource by lazy {
       StringResource("string:browser_login_full_disk_access", "browser_login_full_disk_access", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8261, 194),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8257, 194),
       ))
     }
 
 @delegate:ResourceContentHash(-2_114_908_325)
 internal val Res.string.browser_login_importing: StringResource by lazy {
       StringResource("string:browser_login_importing", "browser_login_importing", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8456, 127),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8452, 127),
       ))
     }
 
 @delegate:ResourceContentHash(-572_417_506)
 internal val Res.string.browser_login_key_unavailable: StringResource by lazy {
       StringResource("string:browser_login_key_unavailable", "browser_login_key_unavailable", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8584, 169),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8580, 169),
       ))
     }
 
 @delegate:ResourceContentHash(-191_039_772)
 internal val Res.string.browser_login_missing: StringResource by lazy {
       StringResource("string:browser_login_missing", "browser_login_missing", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8754, 133),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8750, 133),
       ))
     }
 
 @delegate:ResourceContentHash(628_853_879)
 internal val Res.string.browser_login_open_settings: StringResource by lazy {
       StringResource("string:browser_login_open_settings", "browser_login_open_settings", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8888, 63),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8884, 63),
       ))
     }
 
 @delegate:ResourceContentHash(-465_256_176)
 internal val Res.string.browser_login_permission: StringResource by lazy {
       StringResource("string:browser_login_permission", "browser_login_permission", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8952, 132),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 8948, 132),
       ))
     }
 
 @delegate:ResourceContentHash(299_002_529)
 internal val Res.string.browser_login_refresh: StringResource by lazy {
       StringResource("string:browser_login_refresh", "browser_login_refresh", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9085, 61),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9081, 61),
       ))
     }
 
 @delegate:ResourceContentHash(971_935_532)
 internal val Res.string.browser_login_rejected: StringResource by lazy {
       StringResource("string:browser_login_rejected", "browser_login_rejected", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9147, 174),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9143, 174),
       ))
     }
 
 @delegate:ResourceContentHash(2_059_257_058)
 internal val Res.string.browser_login_unreadable: StringResource by lazy {
       StringResource("string:browser_login_unreadable", "browser_login_unreadable", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9322, 136),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9318, 136),
       ))
     }
 
 @delegate:ResourceContentHash(-1_332_817_593)
 internal val Res.string.browser_login_unsupported: StringResource by lazy {
       StringResource("string:browser_login_unsupported", "browser_login_unsupported", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9459, 169),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9455, 169),
       ))
     }
 
 @delegate:ResourceContentHash(1_537_452_436)
 internal val Res.string.browser_login_youtube: StringResource by lazy {
       StringResource("string:browser_login_youtube", "browser_login_youtube", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9629, 41),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9625, 41),
       ))
     }
 
@@ -891,7 +891,7 @@ internal val Res.string.buy_me_a_coffee: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7239, 43),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2324, 63),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5145, 39),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9671, 43),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9667, 43),
       ))
     }
 
@@ -921,7 +921,7 @@ internal val Res.string.buying_me_a_coffee: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7283, 70),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2388, 90),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5185, 54),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9715, 54),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9711, 54),
       ))
     }
 
@@ -957,7 +957,7 @@ internal val Res.string.cache_size: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7354, 30),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2479, 30),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5240, 30),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9770, 30),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9766, 30),
       ))
     }
 
@@ -973,7 +973,7 @@ internal val Res.string.cached: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("ru"), ), "${MD}values-ru/strings.commonMain.cvr", 9913, 46),
         ResourceItem(setOf(LanguageQualifier("sv"), ), "${MD}values-sv/strings.commonMain.cvr", 6760, 30),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7385, 58),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9801, 22),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9797, 22),
       ))
     }
 
@@ -1002,7 +1002,7 @@ internal val Res.string.can_not_be_empty: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7444, 64),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2510, 40),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5271, 40),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9824, 48),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9820, 48),
       ))
     }
 
@@ -1033,7 +1033,7 @@ internal val Res.string.can_t_add_to_youtube_playlist: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7509, 101),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2551, 85),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5312, 85),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9873, 77),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9869, 77),
       ))
     }
 
@@ -1064,7 +1064,7 @@ internal val Res.string.can_t_delete_from_youtube_playlist: StringResource by la
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7611, 118),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2637, 102),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5398, 90),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9951, 94),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 9947, 94),
       ))
     }
 
@@ -1100,14 +1100,14 @@ internal val Res.string.cancel: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7730, 22),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2740, 22),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5489, 22),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10090, 22),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10086, 22),
       ))
     }
 
 @delegate:ResourceContentHash(1_861_727_721)
 internal val Res.string.cancel_download: StringResource by lazy {
       StringResource("string:cancel_download", "cancel_download", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10046, 43),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10042, 43),
       ))
     }
 
@@ -1141,7 +1141,7 @@ internal val Res.string.canvas_info: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7753, 75),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2763, 67),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5512, 63),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10113, 59),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10109, 59),
       ))
     }
 
@@ -1177,7 +1177,7 @@ internal val Res.string.categories_sponsor_block: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7829, 92),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2831, 64),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5576, 60),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10173, 72),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10169, 72),
       ))
     }
 
@@ -1213,7 +1213,7 @@ internal val Res.string.change: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 8062, 30),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2992, 22),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5753, 22),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10350, 22),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10346, 22),
       ))
     }
 
@@ -1249,7 +1249,7 @@ internal val Res.string.change_language_warning: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 7922, 139),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 2896, 95),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5637, 115),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10246, 103),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10242, 103),
       ))
     }
 
@@ -1285,7 +1285,7 @@ internal val Res.string.chart: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 8093, 41),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3015, 21),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5776, 21),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10373, 21),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10369, 21),
       ))
     }
 
@@ -1321,7 +1321,7 @@ internal val Res.string.check_for_update: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 8135, 56),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3037, 40),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5798, 40),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10395, 48),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10391, 48),
       ))
     }
 
@@ -1357,7 +1357,7 @@ internal val Res.string.checking: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 8192, 40),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3078, 28),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5839, 28),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10444, 28),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10440, 28),
       ))
     }
 
@@ -1393,7 +1393,7 @@ internal val Res.string.clear: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9382, 21),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3387, 21),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6657, 21),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11454, 21),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11450, 21),
       ))
     }
 
@@ -1424,7 +1424,7 @@ internal val Res.string.clear_canvas_cache: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 8233, 82),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3107, 54),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5868, 62),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10473, 50),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10469, 50),
       ))
     }
 
@@ -1460,7 +1460,7 @@ internal val Res.string.clear_downloaded_cache: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 8316, 86),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3162, 58),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5931, 54),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10524, 62),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10520, 62),
       ))
     }
 
@@ -1480,7 +1480,7 @@ internal val Res.string.clear_listening_history: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("uk"), ), "${MD}values-uk/strings.commonMain.cvr", 11949, 115),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9068, 59),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6439, 55),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11224, 63),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11220, 63),
       ))
     }
 
@@ -1500,7 +1500,7 @@ internal val Res.string.clear_listening_history_confirm: StringResource by lazy 
         ResourceItem(setOf(LanguageQualifier("uk"), ), "${MD}values-uk/strings.commonMain.cvr", 11144, 391),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 8403, 271),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 5986, 171),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10587, 187),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10583, 187),
       ))
     }
 
@@ -1519,7 +1519,7 @@ internal val Res.string.clear_listening_history_description: StringResource by l
         ResourceItem(setOf(LanguageQualifier("uk"), ), "${MD}values-uk/strings.commonMain.cvr", 11536, 275),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 8675, 279),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6158, 175),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10775, 167),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10771, 167),
       ))
     }
 
@@ -1539,14 +1539,14 @@ internal val Res.string.clear_listening_history_done: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("uk"), ), "${MD}values-uk/strings.commonMain.cvr", 11812, 136),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 8955, 112),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6334, 104),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10943, 96),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 10939, 96),
       ))
     }
 
 @delegate:ResourceContentHash(1_936_946_593)
 internal val Res.string.clear_listening_history_unpairs: StringResource by lazy {
       StringResource("string:clear_listening_history_unpairs", "clear_listening_history_unpairs", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11040, 183),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11036, 183),
       ))
     }
 
@@ -1582,7 +1582,7 @@ internal val Res.string.clear_player_cache: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9128, 90),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3221, 54),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6495, 54),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11288, 50),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11284, 50),
       ))
     }
 
@@ -1618,7 +1618,7 @@ internal val Res.string.clear_search_history: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9219, 68),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3276, 52),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6550, 52),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11339, 56),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11335, 56),
       ))
     }
 
@@ -1654,7 +1654,7 @@ internal val Res.string.clear_thumbnail_cache: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9288, 93),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3329, 57),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6603, 53),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11396, 57),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11392, 57),
       ))
     }
 
@@ -1681,7 +1681,7 @@ internal val Res.string.close_miniplayer: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9404, 64),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3409, 52),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6679, 52),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11476, 48),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11472, 48),
       ))
     }
 
@@ -1715,14 +1715,14 @@ internal val Res.string.codec: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9469, 33),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3462, 21),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6732, 29),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11525, 21),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11521, 21),
       ))
     }
 
 @delegate:ResourceContentHash(-148_239_760)
 internal val Res.string.collapse_your_library: StringResource by lazy {
       StringResource("string:collapse_your_library", "collapse_your_library", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11547, 57),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11543, 57),
       ))
     }
 
@@ -1749,7 +1749,7 @@ internal val Res.string.combine_local_and_youtube_liked_songs: StringResource by
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9713, 149),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3630, 133),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6900, 117),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11747, 109),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11743, 109),
       ))
     }
 
@@ -1776,14 +1776,14 @@ internal val Res.string.combine_local_and_youtube_liked_songs_description: Strin
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9503, 209),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3484, 145),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 6762, 137),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11605, 141),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11601, 141),
       ))
     }
 
 @delegate:ResourceContentHash(339_035_976)
 internal val Res.string.comment_placeholder: StringResource by lazy {
       StringResource("string:comment_placeholder", "comment_placeholder", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11857, 43),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11853, 43),
       ))
     }
 
@@ -1798,7 +1798,7 @@ internal val Res.string.comment_post_error: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("ru"), ), "${MD}values-ru/strings.commonMain.cvr", 12907, 126),
         ResourceItem(setOf(LanguageQualifier("sv"), ), "${MD}values-sv/strings.commonMain.cvr", 8738, 82),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9863, 70),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11901, 62),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11897, 62),
       ))
     }
 
@@ -1813,7 +1813,7 @@ internal val Res.string.comments: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("ru"), ), "${MD}values-ru/strings.commonMain.cvr", 13737, 48),
         ResourceItem(setOf(LanguageQualifier("sv"), ), "${MD}values-sv/strings.commonMain.cvr", 9292, 32),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10413, 32),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12339, 28),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12335, 28),
       ))
     }
 
@@ -1828,7 +1828,7 @@ internal val Res.string.comments_load_error: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("ru"), ), "${MD}values-ru/strings.commonMain.cvr", 13034, 111),
         ResourceItem(setOf(LanguageQualifier("sv"), ), "${MD}values-sv/strings.commonMain.cvr", 8821, 83),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 9934, 71),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11964, 59),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 11960, 59),
       ))
     }
 
@@ -1843,7 +1843,7 @@ internal val Res.string.comments_log_in_hint: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("ru"), ), "${MD}values-ru/strings.commonMain.cvr", 13146, 184),
         ResourceItem(setOf(LanguageQualifier("sv"), ), "${MD}values-sv/strings.commonMain.cvr", 8905, 88),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10006, 104),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12024, 72),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12020, 72),
       ))
     }
 
@@ -1857,7 +1857,7 @@ internal val Res.string.comments_log_in_message: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("ru"), ), "${MD}values-ru/strings.commonMain.cvr", 13331, 179),
         ResourceItem(setOf(LanguageQualifier("sv"), ), "${MD}values-sv/strings.commonMain.cvr", 8994, 135),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10111, 127),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12097, 103),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12093, 103),
       ))
     }
 
@@ -1872,7 +1872,7 @@ internal val Res.string.comments_need_channel: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("ru"), ), "${MD}values-ru/strings.commonMain.cvr", 13511, 141),
         ResourceItem(setOf(LanguageQualifier("sv"), ), "${MD}values-sv/strings.commonMain.cvr", 9130, 85),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10239, 89),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12201, 77),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12197, 77),
       ))
     }
 
@@ -1887,7 +1887,7 @@ internal val Res.string.comments_turned_off: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("ru"), ), "${MD}values-ru/strings.commonMain.cvr", 13653, 83),
         ResourceItem(setOf(LanguageQualifier("sv"), ), "${MD}values-sv/strings.commonMain.cvr", 9216, 75),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10329, 83),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12279, 59),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12275, 59),
       ))
     }
 
@@ -1920,7 +1920,7 @@ internal val Res.string.commute: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10446, 47),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3764, 23),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7018, 23),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12368, 27),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12364, 27),
       ))
     }
 
@@ -1936,7 +1936,7 @@ internal val Res.string.configured: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("sv"), ), "${MD}values-sv/strings.commonMain.cvr", 9353, 34),
         ResourceItem(setOf(LanguageQualifier("uk"), ), "${MD}values-uk/strings.commonMain.cvr", 12956, 50),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10494, 42),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12396, 34),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12392, 34),
       ))
     }
 
@@ -1972,7 +1972,7 @@ internal val Res.string.content: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10589, 31),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3840, 23),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7082, 23),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12475, 27),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12471, 27),
       ))
     }
 
@@ -2008,7 +2008,7 @@ internal val Res.string.content_country: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10537, 51),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3788, 51),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7042, 39),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12431, 43),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12427, 43),
       ))
     }
 
@@ -2029,7 +2029,7 @@ internal val Res.string.continue_playing: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("uk"), ), "${MD}values-uk/strings.commonMain.cvr", 13297, 68),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10763, 48),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7216, 40),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12617, 48),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12613, 48),
       ))
     }
 
@@ -2048,7 +2048,7 @@ internal val Res.string.continue_playing_endless_subtitle: StringResource by laz
         ResourceItem(setOf(LanguageQualifier("uk"), ), "${MD}values-uk/strings.commonMain.cvr", 13107, 189),
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10621, 141),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7106, 109),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12503, 113),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12499, 113),
       ))
     }
 
@@ -2076,7 +2076,7 @@ internal val Res.string.contributor_email: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10812, 61),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3864, 45),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7257, 53),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12666, 49),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12662, 49),
       ))
     }
 
@@ -2105,7 +2105,7 @@ internal val Res.string.contributor_name: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10874, 60),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3910, 44),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7311, 56),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12716, 48),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12712, 48),
       ))
     }
 
@@ -2133,14 +2133,14 @@ internal val Res.string.copied_to_clipboard: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 10935, 75),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 3955, 55),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7368, 55),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12765, 55),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12761, 55),
       ))
     }
 
 @delegate:ResourceContentHash(-245_835_068)
 internal val Res.string.copyright: StringResource by lazy {
       StringResource("string:copyright", "copyright", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12821, 81),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12817, 81),
       ))
     }
 
@@ -2176,7 +2176,7 @@ internal val Res.string.crash: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 11189, 21),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 4137, 21),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7510, 21),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13013, 21),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13009, 21),
       ))
     }
 
@@ -2212,7 +2212,7 @@ internal val Res.string.crash_log: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 11011, 177),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 4011, 125),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7424, 85),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12903, 109),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 12899, 109),
       ))
     }
 
@@ -2248,42 +2248,42 @@ internal val Res.string.create: StringResource by lazy {
         ResourceItem(setOf(LanguageQualifier("vi"), ), "${MD}values-vi/strings.commonMain.cvr", 11258, 22),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("CN"), ), "${MD}values-zh-rCN/strings.commonMain.cvr", 4198, 22),
         ResourceItem(setOf(LanguageQualifier("zh"), RegionQualifier("TW"), ), "${MD}values-zh-rTW/strings.commonMain.cvr", 7575, 22),
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13438, 22),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13434, 22),
       ))
     }
 
 @delegate:ResourceContentHash(1_653_353_204)
 internal val Res.string.create_new_queue_and_play: StringResource by lazy {
       StringResource("string:create_new_queue_and_play", "create_new_queue_and_play", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13035, 81),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13031, 81),
       ))
     }
 
 @delegate:ResourceContentHash(802_945_594)
 internal val Res.string.create_playlist_description: StringResource by lazy {
       StringResource("string:create_playlist_description", "create_playlist_description", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13117, 79),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13113, 79),
       ))
     }
 
 @delegate:ResourceContentHash(132_134_808)
 internal val Res.string.create_radio_description: StringResource by lazy {
       StringResource("string:create_radio_description", "create_radio_description", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13197, 92),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13193, 92),
       ))
     }
 
 @delegate:ResourceContentHash(1_749_031_708)
 internal val Res.string.create_room_description: StringResource by lazy {
       StringResource("string:create_room_description", "create_room_description", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13290, 59),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13286, 59),
       ))
     }
 
 @delegate:ResourceContentHash(-1_944_162_349)
 internal val Res.string.create_room_live: StringResource by lazy {
       StringResource("string:create_room_live", "create_room_live", setOf(
-        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13350, 48),
+        ResourceItem(setOf(), "${MD}values/strings.commonMain.cvr", 13346, 48),
       ))
     }
 

@@ -1,8 +1,0 @@
-{
-  "locationBySourceSetName": {
-    "appleMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/appleMain/klib/common_appleMain",
-    "commonMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/commonMain",
-    "iosMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/iosMain/klib/common_iosMain",
-    "nativeMain": "/home/stanley/Projects/OCTAVE/SimpMusic/core/common/build/classes/kotlin/metadata/nativeMain/klib/common_nativeMain"
-  }
-}

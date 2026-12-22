@@ -86,20 +86,22 @@ fun SongEntity.toGenericMediaItem(): GenericMediaItem {
 }
 
 fun Track.toGenericMediaItem(): GenericMediaItem {
+    // A local file's id is its own URI, never a YouTube id: fabricating a ytimg
+    // thumbnail from it (…/vi/content://…) only handed the player a dead URL.
     var thumbUrl =
         this.thumbnails?.last()?.url
-            ?: "http://i.ytimg.com/vi/${this.videoId}/maxresdefault.jpg"
-    if (thumbUrl.contains("w120")) {
-        thumbUrl = Regex("([wh])120").replace(thumbUrl, "$1544")
-    }
+            ?: "http://i.ytimg.com/vi/${this.videoId}/maxresdefault.jpg".takeIf { "://" !in this.videoId }
+    thumbUrl?.takeIf { it.contains("w120") }?.let { thumbUrl = Regex("([wh])120").replace(it, "$1544") }
     val artistName: String = this.artists.toListName().connectArtists()
+    // Local files carry a 0x0 thumbnail (or none), which read as video below; they are songs.
     val isSong =
-        (
-            this.thumbnails?.last()?.height != 0 &&
-                this.thumbnails?.last()?.height == this.thumbnails?.last()?.width &&
-                this.thumbnails?.last()?.height != null
-        ) &&
-            (!thumbUrl.contains("hq720") && !thumbUrl.contains("maxresdefault"))
+        this.category == "LOCAL" ||
+            (
+                this.thumbnails?.last()?.height != 0 &&
+                    this.thumbnails?.last()?.height == this.thumbnails?.last()?.width &&
+                    this.thumbnails?.last()?.height != null
+            ) &&
+                (thumbUrl?.contains("hq720") != true && thumbUrl?.contains("maxresdefault") != true)
     return GenericMediaItem(
         mediaId = this.videoId,
         uri = this.videoId,

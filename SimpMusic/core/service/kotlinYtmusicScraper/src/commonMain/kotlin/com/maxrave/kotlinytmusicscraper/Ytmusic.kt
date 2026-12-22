@@ -718,8 +718,12 @@ class Ytmusic {
             parameter("service", "YouTube")
         }
 
+    // Octave is a fork: upstream SimpMusic releases must never be offered as an update
+    // (this build is permanently "behind" upstream, so that nagged on every launch and
+    // the Download button replaced Octave with upstream). The fork repo answers 404
+    // until it publishes a release, which the caller already treats as "no update".
     suspend fun checkForGithubReleaseUpdate() =
-        httpClient.get("https://api.github.com/repos/maxrave-dev/SimpMusic/releases/latest") {
+        httpClient.get("https://api.github.com/repos/ATLAS-DEV78423/Octave-Android/releases/latest") {
             contentType(ContentType.Application.Json)
         }
 

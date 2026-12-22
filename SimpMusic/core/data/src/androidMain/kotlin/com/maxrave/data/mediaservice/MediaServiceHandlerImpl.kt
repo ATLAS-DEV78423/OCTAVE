@@ -1776,6 +1776,7 @@ internal class MediaServiceHandlerImpl(
     override fun playLocalQueue(
         tracks: List<Track>,
         startIndex: Int,
+        queueName: String,
     ) {
         if (tracks.isEmpty()) return
         val index = startIndex.coerceIn(tracks.indices)
@@ -1788,7 +1789,7 @@ internal class MediaServiceHandlerImpl(
                     QueueData.Data(
                         listTracks = tracks,
                         firstPlayedTrack = tracks[index],
-                        playlistName = "On this device",
+                        playlistName = queueName,
                         playlistType = PlaylistType.LOCAL_PLAYLIST,
                     ),
                 queueState = QueueData.StateSource.STATE_INITIALIZED,

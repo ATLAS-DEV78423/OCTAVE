@@ -22,12 +22,12 @@ class DetailItemsTest {
         )
 
     @Test
-    fun anAlbumChipsAreTypeYearCountAndLength() {
-        assertEquals(listOf("Album", "1997", "2 songs", "7:30"), album().chips)
+    fun chipsAreOnlyTheCountAndTheLength() {
+        assertEquals(listOf("2 songs", "7:30"), album().chips)
     }
 
     @Test
-    fun aPlaylistShowsItsOwnerInsteadOfAYear() {
+    fun aPlaylistDoesNotShowItsOwnerOrTypeAsChips() {
         val playlist =
             DetailUi(
                 id = "p",
@@ -38,28 +38,21 @@ class DetailItemsTest {
                 owner = "Stanley",
                 tracks = listOf(track("a")),
             )
-        assertEquals(listOf("Playlist", "Stanley", "1 song", "3:45"), playlist.chips)
+        assertEquals(listOf("1 song", "3:45"), playlist.chips)
     }
 
     @Test
-    fun explicitTracksAddAnExplicitChip() {
+    fun explicitTracksAddNoExplicitChip() {
         val detail = album(tracks = listOf(track("a"), track("b", explicit = true)))
-        assertTrue(detail.chips.contains("Explicit"))
+        assertTrue(detail.chips.none { it == "Explicit" })
     }
 
     @Test
     fun unknownDurationsLeaveOutTheLengthAndEmptyTrackListsAreNotCounted() {
         val detail = album(tracks = emptyList(), year = null)
-        assertEquals(listOf("Album"), detail.chips)
+        assertEquals(emptyList(), detail.chips)
         val unknown = album(tracks = listOf(track("a", seconds = null)))
-        assertEquals(listOf("Album", "1997", "1 song"), unknown.chips)
-    }
-
-    @Test
-    fun kindLabelsReadNaturally() {
-        assertEquals("Album", MediaKind.ALBUM.detailLabel)
-        assertEquals("Playlist", MediaKind.PLAYLIST.detailLabel)
-        assertEquals("Podcast", MediaKind.PODCAST.detailLabel)
+        assertEquals(listOf("1 song"), unknown.chips)
     }
 
     @Test

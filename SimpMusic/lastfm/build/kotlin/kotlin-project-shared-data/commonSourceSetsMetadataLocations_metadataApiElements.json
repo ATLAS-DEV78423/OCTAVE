@@ -1,8 +1,0 @@
-{
-  "locationBySourceSetName": {
-    "appleMain": "/home/stanley/Projects/OCTAVE/SimpMusic/lastfm/build/classes/kotlin/metadata/appleMain/klib/lastfm_appleMain",
-    "commonMain": "/home/stanley/Projects/OCTAVE/SimpMusic/lastfm/build/classes/kotlin/metadata/commonMain",
-    "iosMain": "/home/stanley/Projects/OCTAVE/SimpMusic/lastfm/build/classes/kotlin/metadata/iosMain/klib/lastfm_iosMain",
-    "nativeMain": "/home/stanley/Projects/OCTAVE/SimpMusic/lastfm/build/classes/kotlin/metadata/nativeMain/klib/lastfm_nativeMain"
-  }
-}

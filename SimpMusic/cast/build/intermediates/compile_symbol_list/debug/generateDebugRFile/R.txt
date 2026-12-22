@@ -1,1 +1,0 @@
-int drawable ic_music_cast 0x0

@@ -1,11 +1,19 @@
 package com.maxrave.simpmusic.ui.local
 
+import android.Manifest
+import android.content.ContentUris
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.media.MediaMetadataRetriever
 import android.net.Uri
+import android.os.Build
 import android.provider.DocumentsContract
+import android.provider.MediaStore
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.platform.LocalContext
@@ -22,7 +30,9 @@ import java.io.File
 import java.security.MessageDigest
 
 /**
- * One folder, chosen once through SAF. The scan walks the tree with
+ * One folder, chosen once through SAF, or — until one is chosen — the whole device
+ * music library from MediaStore, so a fresh install finds the songs already in the
+ * Music folder instead of opening on an empty tab. The scan walks the tree with
  * [DocumentsContract] directly (no DocumentFile dependency), reads tags with
  * [MediaMetadataRetriever], copies embedded covers into the app cache as file URIs
  * and keeps the result as JSON so a restart does not re-tag unchanged files.
@@ -30,6 +40,7 @@ import java.security.MessageDigest
 private class AndroidLocalMusicController(
     private val context: Context,
     private val scope: CoroutineScope,
+    private val requestPermission: (String) -> Unit,
 ) : LocalMusicController {
     private val json =
         Json {
@@ -47,9 +58,37 @@ private class AndroidLocalMusicController(
     private val _error = MutableStateFlow<String?>(null)
     override val error: StateFlow<String?> = _error.asStateFlow()
 
+    private val _audioAccessGranted = MutableStateFlow(hasAudioAccess())
+    override val audioAccessGranted: StateFlow<Boolean> = _audioAccessGranted.asStateFlow()
+
     init {
-        if (_library.value.folderUri != null) rescan()
+        if (_library.value.folderUri != null || _audioAccessGranted.value) rescan()
     }
+
+    override fun requestAudioAccess() {
+        if (hasAudioAccess()) {
+            _audioAccessGranted.value = true
+            rescan()
+        } else {
+            requestPermission(audioPermission)
+        }
+    }
+
+    fun onAudioPermissionResult(granted: Boolean) {
+        _audioAccessGranted.value = granted && hasAudioAccess()
+        if (_audioAccessGranted.value) rescan()
+    }
+
+    private val audioPermission: String
+        get() =
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                Manifest.permission.READ_MEDIA_AUDIO
+            } else {
+                Manifest.permission.READ_EXTERNAL_STORAGE
+            }
+
+    private fun hasAudioAccess(): Boolean =
+        context.checkSelfPermission(audioPermission) == PackageManager.PERMISSION_GRANTED
 
     override fun importFolder(treeUri: String) {
         val uri = Uri.parse(treeUri)
@@ -74,7 +113,6 @@ private class AndroidLocalMusicController(
     }
 
     override fun rescan() {
-        val folder = _library.value.folderUri ?: return
         if (_scanning.value) return
         _scanning.value = true
         _error.value = null
@@ -82,13 +120,26 @@ private class AndroidLocalMusicController(
             try {
                 val library =
                     withContext(Dispatchers.IO) {
-                        if (!hasPermission(folder)) throw SecurityException("folder permission lost")
-                        scan(Uri.parse(folder))
+                        val folder = _library.value.folderUri
+                        if (folder != null) {
+                            if (!hasPermission(folder)) throw SecurityException("folder permission lost")
+                            scan(Uri.parse(folder))
+                        } else if (_audioAccessGranted.value) {
+                            scanMediaLibrary()
+                        } else {
+                            _library.value
+                        }
                     }
                 _library.value = library
                 withContext(Dispatchers.IO) { saveIndex(library) }
             } catch (e: SecurityException) {
-                _error.value = "Lost access to that folder. Choose it again."
+                _audioAccessGranted.value = hasAudioAccess()
+                _error.value =
+                    if (_library.value.folderUri == null) {
+                        "Lost music access. Allow it again to scan this device."
+                    } else {
+                        "Lost access to that folder. Choose it again."
+                    }
             } catch (e: Exception) {
                 _error.value = e.message?.takeIf { it.isNotBlank() } ?: "Couldn't read that folder."
             } finally {
@@ -99,26 +150,85 @@ private class AndroidLocalMusicController(
 
     private fun scan(folder: Uri): LocalLibrary {
         val previous = _library.value
-        val cached = previous.tracks.associateBy { it.uri }
         val candidates = mutableListOf<Candidate>()
         walk(folder, DocumentsContract.getTreeDocumentId(folder), candidates)
 
         android.util.Log.d("LocalScan", "candidates=${candidates.size}")
-        val tracks =
-            candidates.map { candidate ->
-                val old = cached[candidate.uri]
-                if (old != null && old.isSameFile(candidate.toBasicTrack()) && coverStillThere(old.artworkUri)) {
-                    old.copy(title = old.title.ifBlank { candidate.displayTitle() })
-                } else {
-                    extract(candidate)
-                }
-            }
-
+        val tracks = tracksFrom(candidates)
         android.util.Log.d("LocalScan", "tracks=${tracks.size}")
         return previous.copy(
             folderName = previous.folderName ?: folderName(folder),
             tracks = sortedForPlayback(mergeScanned(previous.tracks, tracks)),
         )
+    }
+
+    /**
+     * The device library, for when no folder was ever picked: every MediaStore music
+     * row (notification tones are not music there, and the sub-30s guard catches rows
+     * mis-flagged as music). Media URIs need no persisted grant, only the audio
+     * permission the scan is gated on.
+     */
+    private fun scanMediaLibrary(): LocalLibrary {
+        val previous = _library.value
+        val candidates = mutableListOf<Candidate>()
+        val collection = MediaStore.Audio.Media.EXTERNAL_CONTENT_URI
+        context.contentResolver.query(
+            collection,
+            arrayOf(
+                MediaStore.Audio.Media._ID,
+                MediaStore.Audio.Media.DISPLAY_NAME,
+                MediaStore.Audio.Media.MIME_TYPE,
+                MediaStore.Audio.Media.SIZE,
+                MediaStore.Audio.Media.DATE_MODIFIED,
+                MediaStore.Audio.Media.DURATION,
+                MediaStore.Audio.Media.IS_MUSIC,
+            ),
+            null,
+            null,
+            MediaStore.Audio.Media.TITLE + " ASC",
+        )?.use { cursor ->
+            val idIndex = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media._ID)
+            val nameIndex = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.DISPLAY_NAME)
+            val mimeIndex = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.MIME_TYPE)
+            val sizeIndex = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.SIZE)
+            val modifiedIndex = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.DATE_MODIFIED)
+            val durationIndex = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.DURATION)
+            val musicIndex = cursor.getColumnIndexOrThrow(MediaStore.Audio.Media.IS_MUSIC)
+            while (cursor.moveToNext()) {
+                if (cursor.getInt(musicIndex) == 0) continue
+                val duration = cursor.getLong(durationIndex)
+                if (duration in 1 until DEVICE_MUSIC_MIN_DURATION_MS) continue
+                val id = cursor.getLong(idIndex)
+                candidates +=
+                    Candidate(
+                        uri = ContentUris.withAppendedId(collection, id).toString(),
+                        name = cursor.getString(nameIndex) ?: id.toString(),
+                        mime = cursor.getString(mimeIndex),
+                        size = cursor.getLong(sizeIndex),
+                        // MediaStore dates are seconds; the SAF walk reports milliseconds.
+                        modified = cursor.getLong(modifiedIndex) * 1000,
+                    )
+            }
+        }
+
+        android.util.Log.d("LocalScan", "media candidates=${candidates.size}")
+        val tracks = tracksFrom(candidates)
+        return previous.copy(
+            folderName = previous.folderName ?: "Music",
+            tracks = sortedForPlayback(mergeScanned(previous.tracks, tracks)),
+        )
+    }
+
+    private fun tracksFrom(candidates: List<Candidate>): List<LocalTrack> {
+        val cached = _library.value.tracks.associateBy { it.uri }
+        return candidates.map { candidate ->
+            val old = cached[candidate.uri]
+            if (old != null && old.isSameFile(candidate.toBasicTrack()) && coverStillThere(old.artworkUri)) {
+                old.copy(title = old.title.ifBlank { candidate.displayTitle() })
+            } else {
+                extract(candidate)
+            }
+        }
     }
 
     private fun walk(
@@ -287,6 +397,9 @@ private class AndroidLocalMusicController(
 private val AUDIO_EXTENSIONS =
     setOf("mp3", "m4a", "aac", "flac", "ogg", "opus", "wav", "mka")
 
+/** Rows shorter than this are tones, not songs, however MediaStore flagged them. */
+private const val DEVICE_MUSIC_MIN_DURATION_MS = 30_000L
+
 private fun isAudio(
     name: String,
     mime: String?,
@@ -316,5 +429,13 @@ private fun sha1(value: String): String =
 actual fun rememberLocalMusicController(): LocalMusicController {
     val context = LocalContext.current.applicationContext
     val scope = rememberCoroutineScope()
-    return remember(context) { AndroidLocalMusicController(context, scope) }
+    val controllerRef = remember { mutableStateOf<AndroidLocalMusicController?>(null) }
+    val launcher =
+        rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+            controllerRef.value?.onAudioPermissionResult(granted)
+        }
+    return remember(context) {
+        AndroidLocalMusicController(context, scope) { permission -> launcher.launch(permission) }
+            .also { controllerRef.value = it }
+    }
 }

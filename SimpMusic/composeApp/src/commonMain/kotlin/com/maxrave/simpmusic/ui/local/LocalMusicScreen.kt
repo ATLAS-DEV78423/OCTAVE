@@ -44,6 +44,8 @@ fun LocalMusicScreen(
     onShuffle: () -> Unit,
     modifier: Modifier = Modifier,
     bottomPadding: Dp = 0.dp,
+    audioAccessGranted: Boolean = false,
+    onRequestAudioAccess: () -> Unit = {},
 ) {
     val colors = OctaveTheme.colors
     val tracks = library.tracks
@@ -124,13 +126,17 @@ fun LocalMusicScreen(
                     )
                 }
 
-            library.folderUri == null ->
+            library.folderUri == null && !audioAccessGranted && tracks.isEmpty() ->
                 item {
                     OctaveEmptyState(
-                        title = "No music folder yet",
-                        message = "Pick the folder that holds your MP3s and other audio. Octave reads it in place and never moves or edits your files.",
+                        title = "No music found yet",
+                        message = "Let Octave scan the music already on this device, or pick the folder that holds your MP3s. Either way it reads in place and never moves or edits your files.",
                         action = {
-                            OctaveAccentPill(text = "Choose folder", onClick = onChooseFolder)
+                            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                OctaveAccentPill(text = "Scan this device", onClick = onRequestAudioAccess)
+                                Spacer(Modifier.height(OctaveSpacing.xs))
+                                OctaveFilterPill(text = "Choose folder", selected = false, onClick = onChooseFolder)
+                            }
                         },
                     )
                 }
