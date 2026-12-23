@@ -1,0 +1,9 @@
+New:
+- Octave by Atlas Dev: the first official Octave release,
+  built on SimpMusic 2.7.0 (Radio builder, Replay Mix,
+  Delete lyrics, AMOLED theme, app icon chooser)
+Improved:
+- Updates now come from Octave releases on GitHub
+- Releases signed with the Atlas Dev key
+Fixed:
+- Kotlin compiler crash on Java 21+ builds

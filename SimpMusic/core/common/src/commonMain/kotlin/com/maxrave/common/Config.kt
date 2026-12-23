@@ -26,6 +26,13 @@ object Config {
 
     /** Where Octave releases live; every in-app update/download path points here, never upstream. */
     const val OCTAVE_RELEASES_URL = "https://github.com/ATLAS-DEV78423/Octave-Android/releases"
+
+    /**
+     * SHA-256 of the Octave (Atlas Dev) release signing certificate. Octave releases are not
+     * F-Droid builds of com.maxrave.simpmusic, so the F-Droid AllowedAPKSigningKeys check alone
+     * would block every official Octave install; this key is accepted alongside the F-Droid keys.
+     */
+    const val OCTAVE_SIGNING_CERT_SHA256 = "cd437bf55d476dc17ddad43c07cc47319986d0c94627f69dddfa2d6eccdb9ae7"
     const val LOG_IN_URL =
         "https://accounts.google.com/ServiceLogin?ltmpl=music&service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den%26next%3Dhttps%253A%252F%252Fmusic.youtube.com%252F%26feature%3D__FEATURE__&hl=en"
 

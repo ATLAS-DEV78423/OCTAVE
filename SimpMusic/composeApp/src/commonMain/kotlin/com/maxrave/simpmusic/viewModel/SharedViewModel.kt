@@ -1385,7 +1385,7 @@ class SharedViewModel(
             updateRepository.getFdroidSigningKeys().collect { response ->
                 val keys = response.data
                 // No certificate read at all is an unknown answer, and unknown never blocks.
-                if (response is Resource.Success && keys != null && signingCerts.isNotEmpty() && keys.none { it in signingCerts }) {
+                if (response is Resource.Success && keys != null && signingCerts.isNotEmpty() && keys.none { it in signingCerts } && signingCerts.none { it == Config.OCTAVE_SIGNING_CERT_SHA256 }) {
                     _isOfficialBuild.value = false
                 }
             }
